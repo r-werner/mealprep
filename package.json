@@ -12,6 +12,7 @@
     "test": "vitest run",
     "generate:icons": "node scripts/generate-icons.mjs",
     "build:pwa": "node scripts/build-pwa.mjs",
+    "deploy:pages": "node scripts/deploy-gh-pages.mjs",
     "export:web": "expo export --platform web"
   },
   "dependencies": {

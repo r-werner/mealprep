@@ -21,18 +21,20 @@ Cross-platform React Native + Expo mobile application (iOS, Android, and Web) de
 - **Hands-Free Cook Mode (`app/cook/[id].tsx`)**
   - Screen wake-lock (`expo-keep-awake`), live serving scaler, tap-to-complete metric ingredients & steps, Focus Step view, and multiple concurrent countdown timers with haptic alerts.
 
-## Sharing with Students (Zero-Friction Installable PWA)
+## Sharing with Students (Live Installable PWA)
 
-The easiest distribution path for both students (iOS & Android) and maintenance is hosting **MaasPrep** as an **offline-first Progressive Web App (PWA)**:
+**Live app URL:** https://r-werner.github.io/mealprep/
 
 - **How students install it (15 seconds, no App Store needed):**
-  1. Open the hosted HTTPS link on their phone.
+  1. Open **https://r-werner.github.io/mealprep/** on their phone.
   2. **Android (Chrome):** Tap the in-app **Install** button (or menu → *Add to Home Screen*).
   3. **iPhone (Safari):** Tap **Share → Add to Home Screen**.
   4. All assets, recipes, Dutch supermarket prices, and Ionicons fonts are precached by `sw.js`, and pantry/shopping lists persist on-device — works offline inside Albert Heijn, Lidl, Jumbo, and Aldi.
-- **How to host it for free (auto-updates on every push):**
-  - **Vercel / Cloudflare Pages / Netlify (Recommended — keeps this GitHub repo private):** Connect `r-werner/mealprep` — `vercel.json` and `netlify.toml` are preconfigured (`npm run build:pwa` → `dist`), publishing a public HTTPS link students can open and install with zero login.
-  - **GitHub Pages (if you make the repo public):** Copy `docs/github-pages-workflow.yml` to `.github/workflows/deploy-pages.yml` and enable **Settings → Pages → Source: GitHub Actions** to publish at `https://<user>.github.io/mealprep/`.
+- **How to push an update to GitHub Pages:**
+  ```bash
+  npm run deploy:pages
+  ```
+- **Alternative private hosting:** `vercel.json` and `netlify.toml` are also preconfigured (`npm run build:pwa` → `dist`).
 
 ## Getting Started
 
