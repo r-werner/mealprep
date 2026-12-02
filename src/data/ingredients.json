@@ -1,0 +1,1088 @@
+{
+  "schemaVersion": "1.0.0",
+  "region": "Maastricht, NL",
+  "currency": "EUR",
+  "lastUpdated": "2026-12-01",
+  "notes": "Realistic Dutch supermarket pack sizes and typical student-tier shelf prices (huismerk / Prijsfavorieten) across Albert Heijn, Lidl, Jumbo, and Aldi. Update this JSON file anytime to adjust prices or add seasonal items.",
+  "ingredients": [
+    {
+      "id": "rolled_oats",
+      "name": "Rolled Oats",
+      "dutchName": "Havermout",
+      "aliases": ["oats", "havermout", "oatmeal", "rolled oats", "porridge oats"],
+      "unit": "g",
+      "aisle": "grains_pantry",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 180,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 379, "protein": 13.5, "carbs": 59, "fat": 7, "fiber": 10, "ironMg": 4.2 },
+      "stores": {
+        "ah": { "packSize": 500, "packLabel": "500g", "priceEur": 0.99, "productNameNl": "AH Havermout" },
+        "lidl": { "packSize": 500, "packLabel": "500g", "priceEur": 0.79, "productNameNl": "Crownfield Havermout" },
+        "jumbo": { "packSize": 500, "packLabel": "500g", "priceEur": 0.89, "productNameNl": "Jumbo Havermout" },
+        "aldi": { "packSize": 500, "packLabel": "500g", "priceEur": 0.79, "productNameNl": "Golden Breakfast Havermout" }
+      }
+    },
+    {
+      "id": "basmati_rice",
+      "name": "Basmati Rice",
+      "dutchName": "Basmatirijst",
+      "aliases": ["rice", "rijst", "basmati", "basmatirijst", "white rice", "witte rijst", "zilvervliesrijst"],
+      "unit": "g",
+      "aisle": "grains_pantry",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 350, "protein": 7.5, "carbs": 78, "fat": 0.8, "fiber": 1.4, "ironMg": 0.8 },
+      "stores": {
+        "ah": { "packSize": 1000, "packLabel": "1kg", "priceEur": 2.49, "productNameNl": "AH Basmatirijst" },
+        "lidl": { "packSize": 1000, "packLabel": "1kg", "priceEur": 1.99, "productNameNl": "Golden Sun Basmatirijst" },
+        "jumbo": { "packSize": 1000, "packLabel": "1kg", "priceEur": 2.29, "productNameNl": "Jumbo Basmatirijst" },
+        "aldi": { "packSize": 1000, "packLabel": "1kg", "priceEur": 1.99, "productNameNl": "Bon-Ri Basmatirijst" }
+      }
+    },
+    {
+      "id": "pasta_penne",
+      "name": "Whole Wheat Pasta",
+      "dutchName": "Volkoren penne",
+      "aliases": ["pasta", "penne", "spaghetti", "fusilli", "volkoren pasta", "macaroni"],
+      "unit": "g",
+      "aisle": "grains_pantry",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 348, "protein": 13, "carbs": 66, "fat": 2.2, "fiber": 7.5, "ironMg": 3.0 },
+      "stores": {
+        "ah": { "packSize": 1000, "packLabel": "1kg", "priceEur": 1.99, "productNameNl": "AH Volkoren Penne 1kg" },
+        "lidl": { "packSize": 500, "packLabel": "500g", "priceEur": 0.99, "productNameNl": "Combino Volkoren Penne" },
+        "jumbo": { "packSize": 500, "packLabel": "500g", "priceEur": 1.09, "productNameNl": "Jumbo Volkoren Penne" },
+        "aldi": { "packSize": 500, "packLabel": "500g", "priceEur": 0.95, "productNameNl": "Cucina Volkoren Penne" }
+      }
+    },
+    {
+      "id": "egg_noodles",
+      "name": "Quick Wok Noodles",
+      "dutchName": "Eiernoedels / mie",
+      "aliases": ["noodles", "noedels", "mie", "woknoedels", "ramen", "egg noodles"],
+      "unit": "g",
+      "aisle": "grains_pantry",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 355, "protein": 11.5, "carbs": 70, "fat": 2.5, "fiber": 3.0, "ironMg": 1.8 },
+      "stores": {
+        "ah": { "packSize": 250, "packLabel": "250g", "priceEur": 1.39, "productNameNl": "AH Mie Nestjes" },
+        "lidl": { "packSize": 250, "packLabel": "250g", "priceEur": 1.09, "productNameNl": "Vitasia Mie Noedels" },
+        "jumbo": { "packSize": 250, "packLabel": "250g", "priceEur": 1.25, "productNameNl": "Jumbo Mie Nestjes" },
+        "aldi": { "packSize": 250, "packLabel": "250g", "priceEur": 1.09, "productNameNl": "Asia Green Mie" }
+      }
+    },
+    {
+      "id": "couscous",
+      "name": "Whole Wheat Couscous",
+      "dutchName": "Volkoren couscous",
+      "aliases": ["couscous", "volkoren couscous"],
+      "unit": "g",
+      "aisle": "grains_pantry",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 350, "protein": 12.5, "carbs": 68, "fat": 2.0, "fiber": 6.5, "ironMg": 2.1 },
+      "stores": {
+        "ah": { "packSize": 400, "packLabel": "400g", "priceEur": 1.59, "productNameNl": "AH Volkoren Couscous" },
+        "lidl": { "packSize": 500, "packLabel": "500g", "priceEur": 1.39, "productNameNl": "Golden Sun Couscous" },
+        "jumbo": { "packSize": 400, "packLabel": "400g", "priceEur": 1.49, "productNameNl": "Jumbo Couscous" },
+        "aldi": { "packSize": 500, "packLabel": "500g", "priceEur": 1.35, "productNameNl": "Bon-Ri Couscous" }
+      }
+    },
+    {
+      "id": "red_lentils",
+      "name": "Red Lentils (Dry)",
+      "dutchName": "Rode linzen",
+      "aliases": ["lentils", "linzen", "red lentils", "rode linzen", "dal"],
+      "unit": "g",
+      "aisle": "grains_pantry",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 340, "protein": 24, "carbs": 52, "fat": 1.5, "fiber": 11, "ironMg": 7.5 },
+      "stores": {
+        "ah": { "packSize": 500, "packLabel": "500g", "priceEur": 1.79, "productNameNl": "AH Rode Linzen" },
+        "lidl": { "packSize": 500, "packLabel": "500g", "priceEur": 1.49, "productNameNl": "Freshona Rode Linzen" },
+        "jumbo": { "packSize": 500, "packLabel": "500g", "priceEur": 1.69, "productNameNl": "Jumbo Rode Linzen" },
+        "aldi": { "packSize": 500, "packLabel": "500g", "priceEur": 1.49, "productNameNl": "King's Crown Rode Linzen" }
+      }
+    },
+    {
+      "id": "rice_cakes",
+      "name": "Whole Grain Rice Cakes",
+      "dutchName": "Rijstwafels",
+      "aliases": ["rice cakes", "rijstwafels", "rijstwafel", "maiswafels"],
+      "unit": "pcs",
+      "gramsPerPiece": 8,
+      "aisle": "grains_pantry",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 120,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 385, "protein": 8, "carbs": 80, "fat": 2.8, "fiber": 3.5, "ironMg": 1.4 },
+      "stores": {
+        "ah": { "packSize": 14, "packLabel": "14 pcs (100g)", "priceEur": 0.89, "productNameNl": "AH Zilvervlies Rijstwafels" },
+        "lidl": { "packSize": 14, "packLabel": "14 pcs (100g)", "priceEur": 0.69, "productNameNl": "Sondey Rijstwafels" },
+        "jumbo": { "packSize": 14, "packLabel": "14 pcs (100g)", "priceEur": 0.79, "productNameNl": "Jumbo Rijstwafels" },
+        "aldi": { "packSize": 14, "packLabel": "14 pcs (100g)", "priceEur": 0.69, "productNameNl": "Biscotto Rijstwafels" }
+      }
+    },
+    {
+      "id": "whole_wheat_bread",
+      "name": "Whole Wheat Bread",
+      "dutchName": "Volkorenbrood (heel)",
+      "aliases": ["bread", "brood", "volkorenbrood", "toast", "boterham", "slices of bread"],
+      "unit": "pcs",
+      "gramsPerPiece": 35,
+      "aisle": "bakery",
+      "storage": "pantry",
+      "isPerishable": true,
+      "shelfLifeDays": 4,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 245, "protein": 10.5, "carbs": 42, "fat": 2.8, "fiber": 6.8, "ironMg": 2.4 },
+      "stores": {
+        "ah": { "packSize": 22, "packLabel": "800g loaf (22 slices)", "priceEur": 1.59, "productNameNl": "AH Volkoren Heel" },
+        "lidl": { "packSize": 22, "packLabel": "800g loaf (22 slices)", "priceEur": 1.29, "productNameNl": "Lidl Vers Volkorenbrood" },
+        "jumbo": { "packSize": 22, "packLabel": "800g loaf (22 slices)", "priceEur": 1.49, "productNameNl": "Jumbo Volkoren Heel" },
+        "aldi": { "packSize": 22, "packLabel": "800g loaf (22 slices)", "priceEur": 1.29, "productNameNl": "Goudkorn Volkorenbrood" }
+      }
+    },
+    {
+      "id": "tortilla_wraps",
+      "name": "Whole Wheat Tortilla Wraps",
+      "dutchName": "Volkoren wraps",
+      "aliases": ["wraps", "tortillas", "tortilla", "volkoren wraps", "wrap"],
+      "unit": "pcs",
+      "gramsPerPiece": 60,
+      "aisle": "bakery",
+      "storage": "pantry",
+      "isPerishable": true,
+      "shelfLifeDays": 7,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 302, "protein": 9.2, "carbs": 50, "fat": 6.5, "fiber": 5.5, "ironMg": 1.9 },
+      "stores": {
+        "ah": { "packSize": 6, "packLabel": "6 wraps (360g)", "priceEur": 1.59, "productNameNl": "AH Volkoren Tortilla Wraps" },
+        "lidl": { "packSize": 6, "packLabel": "6 wraps (360g)", "priceEur": 1.29, "productNameNl": "El Tequito Volkoren Wraps" },
+        "jumbo": { "packSize": 6, "packLabel": "6 wraps (360g)", "priceEur": 1.45, "productNameNl": "Jumbo Volkoren Wraps" },
+        "aldi": { "packSize": 6, "packLabel": "6 wraps (360g)", "priceEur": 1.25, "productNameNl": "Poco Loco Wraps" }
+      }
+    },
+    {
+      "id": "eggs",
+      "name": "Free-Range Eggs",
+      "dutchName": "Scharreleieren (M/L)",
+      "aliases": ["egg", "eggs", "ei", "eieren", "scharreleieren"],
+      "unit": "pcs",
+      "gramsPerPiece": 60,
+      "aisle": "dairy_eggs",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 18,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 143, "protein": 12.6, "carbs": 0.7, "fat": 9.5, "fiber": 0, "ironMg": 1.8 },
+      "stores": {
+        "ah": { "packSize": 10, "packLabel": "10 pcs", "priceEur": 3.19, "productNameNl": "AH Scharreleieren 10 stuks" },
+        "lidl": { "packSize": 10, "packLabel": "10 pcs", "priceEur": 2.69, "productNameNl": "Lidl Scharreleieren 10 stuks" },
+        "jumbo": { "packSize": 10, "packLabel": "10 pcs", "priceEur": 2.99, "productNameNl": "Jumbo Scharreleieren 10 stuks" },
+        "aldi": { "packSize": 10, "packLabel": "10 pcs", "priceEur": 2.69, "productNameNl": "Aldi Scharreleieren 10 stuks" }
+      }
+    },
+    {
+      "id": "kwark",
+      "name": "Dutch Low-Fat Kwark",
+      "dutchName": "Magere kwark",
+      "aliases": ["kwark", "magere kwark", "volle kwark", "quark", "greek yogurt", "yoghurt", "yogurt"],
+      "unit": "g",
+      "aisle": "dairy_eggs",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 8,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 55, "protein": 9.2, "carbs": 3.8, "fat": 0.2, "fiber": 0, "ironMg": 0.1 },
+      "stores": {
+        "ah": { "packSize": 500, "packLabel": "500g tub", "priceEur": 1.29, "productNameNl": "AH Magere Kwark 500g" },
+        "lidl": { "packSize": 500, "packLabel": "500g tub", "priceEur": 1.09, "productNameNl": "Milbona Magere Kwark" },
+        "jumbo": { "packSize": 500, "packLabel": "500g tub", "priceEur": 1.19, "productNameNl": "Jumbo Magere Kwark" },
+        "aldi": { "packSize": 500, "packLabel": "500g tub", "priceEur": 1.09, "productNameNl": "Milsani Magere Kwark" }
+      }
+    },
+    {
+      "id": "milk",
+      "name": "Semi-Skimmed Milk",
+      "dutchName": "Halfvolle melk",
+      "aliases": ["milk", "melk", "halfvolle melk", "oat milk", "havermelk"],
+      "unit": "ml",
+      "aisle": "dairy_eggs",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 7,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 47, "protein": 3.5, "carbs": 4.7, "fat": 1.5, "fiber": 0, "ironMg": 0.05 },
+      "stores": {
+        "ah": { "packSize": 1000, "packLabel": "1L carton", "priceEur": 1.29, "productNameNl": "AH Halfvolle Melk 1L" },
+        "lidl": { "packSize": 1000, "packLabel": "1L carton", "priceEur": 1.09, "productNameNl": "Milbona Halfvolle Melk" },
+        "jumbo": { "packSize": 1000, "packLabel": "1L carton", "priceEur": 1.19, "productNameNl": "Jumbo Halfvolle Melk" },
+        "aldi": { "packSize": 1000, "packLabel": "1L carton", "priceEur": 1.09, "productNameNl": "Milsani Halfvolle Melk" }
+      }
+    },
+    {
+      "id": "gouda_cheese",
+      "name": "Grated Gouda Cheese",
+      "dutchName": "Geraspte jonge kaas",
+      "aliases": ["cheese", "kaas", "gouda", "geraspte kaas", "grated cheese", "jonge kaas"],
+      "unit": "g",
+      "aisle": "dairy_eggs",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 12,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 356, "protein": 24.5, "carbs": 0.5, "fat": 28, "fiber": 0, "ironMg": 0.2 },
+      "stores": {
+        "ah": { "packSize": 200, "packLabel": "200g bag", "priceEur": 2.49, "productNameNl": "AH Geraspte Gouda 48+" },
+        "lidl": { "packSize": 200, "packLabel": "200g bag", "priceEur": 1.99, "productNameNl": "Milbona Geraspte Kaas" },
+        "jumbo": { "packSize": 200, "packLabel": "200g bag", "priceEur": 2.29, "productNameNl": "Jumbo Geraspte Kaas" },
+        "aldi": { "packSize": 200, "packLabel": "200g bag", "priceEur": 1.99, "productNameNl": "Kaasmeester Geraspte Kaas" }
+      }
+    },
+    {
+      "id": "feta_cheese",
+      "name": "Feta / White Salad Cheese",
+      "dutchName": "Witte kaas / feta",
+      "aliases": ["feta", "witte kaas", "salad cheese", "feta cheese"],
+      "unit": "g",
+      "aisle": "dairy_eggs",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 10,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 265, "protein": 15, "carbs": 1.5, "fat": 22, "fiber": 0, "ironMg": 0.6 },
+      "stores": {
+        "ah": { "packSize": 200, "packLabel": "200g block", "priceEur": 2.19, "productNameNl": "AH Witte Kaas / Feta" },
+        "lidl": { "packSize": 200, "packLabel": "200g block", "priceEur": 1.69, "productNameNl": "Eridanous Witte Kaas" },
+        "jumbo": { "packSize": 200, "packLabel": "200g block", "priceEur": 1.99, "productNameNl": "Jumbo Witte Kaas" },
+        "aldi": { "packSize": 200, "packLabel": "200g block", "priceEur": 1.69, "productNameNl": "Lyttos Witte Kaas" }
+      }
+    },
+    {
+      "id": "mozzarella",
+      "name": "Mozzarella Ball",
+      "dutchName": "Mozzarella",
+      "aliases": ["mozzarella", "mozzarella ball"],
+      "unit": "g",
+      "aisle": "dairy_eggs",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 7,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 250, "protein": 18, "carbs": 1.0, "fat": 19, "fiber": 0, "ironMg": 0.2 },
+      "stores": {
+        "ah": { "packSize": 125, "packLabel": "125g ball", "priceEur": 1.19, "productNameNl": "AH Mozzarella 125g" },
+        "lidl": { "packSize": 125, "packLabel": "125g ball", "priceEur": 0.89, "productNameNl": "Lovilio Mozzarella" },
+        "jumbo": { "packSize": 125, "packLabel": "125g ball", "priceEur": 1.09, "productNameNl": "Jumbo Mozzarella" },
+        "aldi": { "packSize": 125, "packLabel": "125g ball", "priceEur": 0.89, "productNameNl": "Cucina Mozzarella" }
+      }
+    },
+    {
+      "id": "chicken_breast",
+      "name": "Chicken Breast",
+      "dutchName": "Kipfilet",
+      "aliases": ["chicken", "chicken breast", "kip", "kipfilet", "kipblokjes"],
+      "unit": "g",
+      "aisle": "protein",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 4,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 115, "protein": 23.5, "carbs": 0, "fat": 2.0, "fiber": 0, "ironMg": 0.7 },
+      "stores": {
+        "ah": { "packSize": 500, "packLabel": "500g pack", "priceEur": 5.99, "productNameNl": "AH Kipfilet 500g" },
+        "lidl": { "packSize": 500, "packLabel": "500g pack", "priceEur": 4.99, "productNameNl": "Lidl Verse Kipfilet 500g" },
+        "jumbo": { "packSize": 500, "packLabel": "500g pack", "priceEur": 5.49, "productNameNl": "Jumbo Kipfilet 500g" },
+        "aldi": { "packSize": 500, "packLabel": "500g pack", "priceEur": 4.99, "productNameNl": "Aldi Verse Kipfilet 500g" }
+      }
+    },
+    {
+      "id": "firm_tofu",
+      "name": "Firm Tofu",
+      "dutchName": "Tofu naturel",
+      "aliases": ["tofu", "tahoe", "firm tofu", "tofu naturel"],
+      "unit": "g",
+      "aisle": "protein",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 10,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 128, "protein": 13.5, "carbs": 1.8, "fat": 7.5, "fiber": 1.0, "ironMg": 2.7 },
+      "stores": {
+        "ah": { "packSize": 375, "packLabel": "375g block", "priceEur": 1.69, "productNameNl": "AH Tofu Naturel 375g" },
+        "lidl": { "packSize": 350, "packLabel": "350g block", "priceEur": 1.39, "productNameNl": "Vemondo Tofu Naturel" },
+        "jumbo": { "packSize": 375, "packLabel": "375g block", "priceEur": 1.59, "productNameNl": "Jumbo Tofu Naturel" },
+        "aldi": { "packSize": 350, "packLabel": "350g block", "priceEur": 1.39, "productNameNl": "My Vay Tofu Naturel" }
+      }
+    },
+    {
+      "id": "rookworst",
+      "name": "Smoked Sausage (or Veggie)",
+      "dutchName": "Rookworst / Vega rookworst",
+      "aliases": ["rookworst", "sausage", "smoked sausage", "vega rookworst", "worst"],
+      "unit": "g",
+      "aisle": "protein",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 14,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 245, "protein": 14, "carbs": 4.0, "fat": 19, "fiber": 0.5, "ironMg": 1.4 },
+      "stores": {
+        "ah": { "packSize": 275, "packLabel": "275g", "priceEur": 2.79, "productNameNl": "AH Gelderse Rookworst" },
+        "lidl": { "packSize": 275, "packLabel": "275g", "priceEur": 2.19, "productNameNl": "Lidl Gelderse Rookworst" },
+        "jumbo": { "packSize": 275, "packLabel": "275g", "priceEur": 2.49, "productNameNl": "Jumbo Rookworst" },
+        "aldi": { "packSize": 275, "packLabel": "275g", "priceEur": 2.19, "productNameNl": "Aldi Rookworst" }
+      }
+    },
+    {
+      "id": "salmon_fillet",
+      "name": "Salmon Fillets",
+      "dutchName": "Zalmfilet",
+      "aliases": ["salmon", "zalm", "zalmfilet", "salmon fillet"],
+      "unit": "g",
+      "aisle": "protein",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 3,
+      "pantryStaple": false,
+      "isHealthyFat": true,
+      "nutritionPer100g": { "kcal": 208, "protein": 20.5, "carbs": 0, "fat": 13.5, "fiber": 0, "ironMg": 0.8 },
+      "stores": {
+        "ah": { "packSize": 250, "packLabel": "250g (2 fillets)", "priceEur": 5.49, "productNameNl": "AH Zalmfilet 250g" },
+        "lidl": { "packSize": 250, "packLabel": "250g (2 fillets)", "priceEur": 4.49, "productNameNl": "Ocean Sea Zalmfilet" },
+        "jumbo": { "packSize": 250, "packLabel": "250g (2 fillets)", "priceEur": 4.99, "productNameNl": "Jumbo Zalmfilet 250g" },
+        "aldi": { "packSize": 250, "packLabel": "250g (2 fillets)", "priceEur": 4.49, "productNameNl": "Golden Seafood Zalmfilet" }
+      }
+    },
+    {
+      "id": "canned_tuna",
+      "name": "Canned Tuna in Water",
+      "dutchName": "Tonijn in water",
+      "aliases": ["tuna", "tonijn", "canned tuna", "blikje tonijn"],
+      "unit": "g",
+      "aisle": "canned_jars",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": false,
+      "isHealthyFat": true,
+      "nutritionPer100g": { "kcal": 108, "protein": 24, "carbs": 0, "fat": 1.0, "fiber": 0, "ironMg": 1.3 },
+      "stores": {
+        "ah": { "packSize": 160, "packLabel": "160g can", "priceEur": 1.89, "productNameNl": "AH Tonijnstukken in water" },
+        "lidl": { "packSize": 160, "packLabel": "160g can", "priceEur": 1.49, "productNameNl": "Nixe Tonijn in water" },
+        "jumbo": { "packSize": 160, "packLabel": "160g can", "priceEur": 1.69, "productNameNl": "Jumbo Tonijn in water" },
+        "aldi": { "packSize": 160, "packLabel": "160g can", "priceEur": 1.49, "productNameNl": "Golden Seafood Tonijn" }
+      }
+    },
+    {
+      "id": "canned_black_beans",
+      "name": "Canned Black Beans",
+      "dutchName": "Zwarte bonen (blik)",
+      "aliases": ["black beans", "zwarte bonen", "beans", "bonen"],
+      "unit": "g",
+      "aisle": "canned_jars",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 115, "protein": 7.6, "carbs": 16, "fat": 0.6, "fiber": 7.5, "ironMg": 2.1 },
+      "stores": {
+        "ah": { "packSize": 400, "packLabel": "400g can", "priceEur": 1.19, "productNameNl": "AH Zwarte Bonen 400g" },
+        "lidl": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.89, "productNameNl": "Freshona Zwarte Bonen" },
+        "jumbo": { "packSize": 400, "packLabel": "400g can", "priceEur": 1.05, "productNameNl": "Jumbo Zwarte Bonen" },
+        "aldi": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.89, "productNameNl": "King's Crown Zwarte Bonen" }
+      }
+    },
+    {
+      "id": "canned_kidney_beans",
+      "name": "Canned Red Kidney Beans",
+      "dutchName": "Kidneybonen (blik)",
+      "aliases": ["kidney beans", "kidneybonen", "red beans", "rode bonen"],
+      "unit": "g",
+      "aisle": "canned_jars",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 110, "protein": 7.5, "carbs": 15.5, "fat": 0.5, "fiber": 6.8, "ironMg": 2.2 },
+      "stores": {
+        "ah": { "packSize": 400, "packLabel": "400g can", "priceEur": 1.09, "productNameNl": "AH Kidneybonen 400g" },
+        "lidl": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.79, "productNameNl": "Freshona Kidneybonen" },
+        "jumbo": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.99, "productNameNl": "Jumbo Kidneybonen" },
+        "aldi": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.79, "productNameNl": "King's Crown Kidneybonen" }
+      }
+    },
+    {
+      "id": "canned_chickpeas",
+      "name": "Canned Chickpeas",
+      "dutchName": "Kikkererwten (blik)",
+      "aliases": ["chickpeas", "kikkererwten", "garbanzo"],
+      "unit": "g",
+      "aisle": "canned_jars",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 135, "protein": 7.2, "carbs": 18, "fat": 2.4, "fiber": 6.4, "ironMg": 2.4 },
+      "stores": {
+        "ah": { "packSize": 400, "packLabel": "400g can", "priceEur": 1.09, "productNameNl": "AH Kikkererwten 400g" },
+        "lidl": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.85, "productNameNl": "Freshona Kikkererwten" },
+        "jumbo": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.99, "productNameNl": "Jumbo Kikkererwten" },
+        "aldi": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.85, "productNameNl": "King's Crown Kikkererwten" }
+      }
+    },
+    {
+      "id": "canned_tomatoes",
+      "name": "Diced Canned Tomatoes",
+      "dutchName": "Tomatenblokjes (blik)",
+      "aliases": ["canned tomatoes", "diced tomatoes", "tomatenblokjes", "gepelde tomaten", "passata"],
+      "unit": "g",
+      "aisle": "canned_jars",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 24, "protein": 1.2, "carbs": 4.0, "fat": 0.2, "fiber": 1.2, "ironMg": 0.6 },
+      "stores": {
+        "ah": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.89, "productNameNl": "AH Tomatenblokjes 400g" },
+        "lidl": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.69, "productNameNl": "Nostia Tomatenblokjes" },
+        "jumbo": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.79, "productNameNl": "Jumbo Tomatenblokjes" },
+        "aldi": { "packSize": 400, "packLabel": "400g can", "priceEur": 0.69, "productNameNl": "Cucina Tomatenblokjes" }
+      }
+    },
+    {
+      "id": "coconut_milk",
+      "name": "Coconut Milk",
+      "dutchName": "Kokosmelk",
+      "aliases": ["coconut milk", "kokosmelk"],
+      "unit": "ml",
+      "aisle": "canned_jars",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 175, "protein": 1.6, "carbs": 3.0, "fat": 17.5, "fiber": 0.5, "ironMg": 0.8 },
+      "stores": {
+        "ah": { "packSize": 400, "packLabel": "400ml can", "priceEur": 1.49, "productNameNl": "AH Kokosmelk 400ml" },
+        "lidl": { "packSize": 400, "packLabel": "400ml can", "priceEur": 1.19, "productNameNl": "Vitasia Kokosmelk" },
+        "jumbo": { "packSize": 400, "packLabel": "400ml can", "priceEur": 1.39, "productNameNl": "Jumbo Kokosmelk" },
+        "aldi": { "packSize": 400, "packLabel": "400ml can", "priceEur": 1.19, "productNameNl": "Asia Green Kokosmelk" }
+      }
+    },
+    {
+      "id": "canned_sweetcorn",
+      "name": "Canned Sweetcorn",
+      "dutchName": "Maïskorrels (blik)",
+      "aliases": ["sweetcorn", "corn", "mais", "maïskorrels", "maïs"],
+      "unit": "g",
+      "aisle": "canned_jars",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 82, "protein": 2.9, "carbs": 14, "fat": 1.2, "fiber": 2.5, "ironMg": 0.5 },
+      "stores": {
+        "ah": { "packSize": 300, "packLabel": "300g can", "priceEur": 0.99, "productNameNl": "AH Maïs 300g" },
+        "lidl": { "packSize": 300, "packLabel": "300g can", "priceEur": 0.79, "productNameNl": "Freshona Maïs" },
+        "jumbo": { "packSize": 300, "packLabel": "300g can", "priceEur": 0.89, "productNameNl": "Jumbo Maïs" },
+        "aldi": { "packSize": 300, "packLabel": "300g can", "priceEur": 0.79, "productNameNl": "King's Crown Maïs" }
+      }
+    },
+    {
+      "id": "green_pesto",
+      "name": "Green Basil Pesto",
+      "dutchName": "Groene pesto",
+      "aliases": ["pesto", "green pesto", "groene pesto", "basil pesto", "pesto verde"],
+      "unit": "g",
+      "aisle": "canned_jars",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 10,
+      "pantryStaple": false,
+      "isHealthyFat": true,
+      "nutritionPer100g": { "kcal": 420, "protein": 4.8, "carbs": 6.5, "fat": 41, "fiber": 1.5, "ironMg": 1.2 },
+      "stores": {
+        "ah": { "packSize": 190, "packLabel": "190g jar", "priceEur": 1.69, "productNameNl": "AH Pesto Verde 190g" },
+        "lidl": { "packSize": 190, "packLabel": "190g jar", "priceEur": 1.29, "productNameNl": "Baresa Pesto Verde" },
+        "jumbo": { "packSize": 190, "packLabel": "190g jar", "priceEur": 1.49, "productNameNl": "Jumbo Groene Pesto" },
+        "aldi": { "packSize": 190, "packLabel": "190g jar", "priceEur": 1.29, "productNameNl": "Cucina Groene Pesto" }
+      }
+    },
+    {
+      "id": "hummus",
+      "name": "Classic Hummus",
+      "dutchName": "Hummus naturel",
+      "aliases": ["hummus", "hoemoes", "humus"],
+      "unit": "g",
+      "aisle": "dairy_eggs",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 8,
+      "pantryStaple": false,
+      "isHealthyFat": true,
+      "nutritionPer100g": { "kcal": 245, "protein": 7.5, "carbs": 12, "fat": 18, "fiber": 5.2, "ironMg": 2.0 },
+      "stores": {
+        "ah": { "packSize": 200, "packLabel": "200g tub", "priceEur": 1.59, "productNameNl": "AH Hummus Naturel 200g" },
+        "lidl": { "packSize": 200, "packLabel": "200g tub", "priceEur": 1.29, "productNameNl": "Chef Select Hummus" },
+        "jumbo": { "packSize": 200, "packLabel": "200g tub", "priceEur": 1.49, "productNameNl": "Jumbo Hummus Naturel" },
+        "aldi": { "packSize": 200, "packLabel": "200g tub", "priceEur": 1.25, "productNameNl": "Aldi Hummus Naturel" }
+      }
+    },
+    {
+      "id": "peanut_butter",
+      "name": "100% Peanut Butter",
+      "dutchName": "100% Pindakaas",
+      "aliases": ["peanut butter", "pindakaas", "pb", "100% pindakaas"],
+      "unit": "g",
+      "aisle": "grains_pantry",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 180,
+      "pantryStaple": true,
+      "isHealthyFat": true,
+      "nutritionPer100g": { "kcal": 615, "protein": 26, "carbs": 12, "fat": 50, "fiber": 8.0, "ironMg": 2.1 },
+      "stores": {
+        "ah": { "packSize": 350, "packLabel": "350g jar", "priceEur": 2.29, "productNameNl": "AH 100% Pindakaas" },
+        "lidl": { "packSize": 350, "packLabel": "350g jar", "priceEur": 1.99, "productNameNl": "Maribel 100% Pindakaas" },
+        "jumbo": { "packSize": 350, "packLabel": "350g jar", "priceEur": 2.15, "productNameNl": "Jumbo 100% Pindakaas" },
+        "aldi": { "packSize": 350, "packLabel": "350g jar", "priceEur": 1.95, "productNameNl": "Aldi 100% Pindakaas" }
+      }
+    },
+    {
+      "id": "honey",
+      "name": "Runny Honey",
+      "dutchName": "Bloemenhoning",
+      "aliases": ["honey", "honing", "bloemenhoning", "maple syrup"],
+      "unit": "ml",
+      "aisle": "grains_pantry",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 304, "protein": 0.3, "carbs": 82, "fat": 0, "fiber": 0, "ironMg": 0.4 },
+      "stores": {
+        "ah": { "packSize": 350, "packLabel": "350ml bottle", "priceEur": 2.79, "productNameNl": "AH Bloemenhoning" },
+        "lidl": { "packSize": 350, "packLabel": "350ml bottle", "priceEur": 2.29, "productNameNl": "Maribel Bloemenhoning" },
+        "jumbo": { "packSize": 350, "packLabel": "350ml bottle", "priceEur": 2.59, "productNameNl": "Jumbo Bloemenhoning" },
+        "aldi": { "packSize": 350, "packLabel": "350ml bottle", "priceEur": 2.29, "productNameNl": "Aldi Bloemenhoning" }
+      }
+    },
+    {
+      "id": "walnuts",
+      "name": "Unsalted Walnuts",
+      "dutchName": "Ongezouten walnoten",
+      "aliases": ["walnuts", "walnoten", "nuts", "noten", "mixed nuts"],
+      "unit": "g",
+      "aisle": "grains_pantry",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 120,
+      "pantryStaple": false,
+      "isHealthyFat": true,
+      "nutritionPer100g": { "kcal": 654, "protein": 15, "carbs": 14, "fat": 65, "fiber": 6.7, "ironMg": 2.9 },
+      "stores": {
+        "ah": { "packSize": 200, "packLabel": "200g bag", "priceEur": 3.19, "productNameNl": "AH Ongezouten Walnoten" },
+        "lidl": { "packSize": 200, "packLabel": "200g bag", "priceEur": 2.49, "productNameNl": "Alesto Walnoten" },
+        "jumbo": { "packSize": 200, "packLabel": "200g bag", "priceEur": 2.89, "productNameNl": "Jumbo Walnoten" },
+        "aldi": { "packSize": 200, "packLabel": "200g bag", "priceEur": 2.49, "productNameNl": "Trader Joe's Walnoten" }
+      }
+    },
+    {
+      "id": "frozen_spinach",
+      "name": "Frozen Chopped Spinach",
+      "dutchName": "Diepvries spinazie",
+      "aliases": ["frozen spinach", "diepvries spinazie", "spinach", "spinazie", "deelblokjes spinazie"],
+      "unit": "g",
+      "aisle": "frozen",
+      "storage": "freezer",
+      "isPerishable": false,
+      "shelfLifeDays": 180,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 24, "protein": 2.9, "carbs": 1.6, "fat": 0.4, "fiber": 2.6, "ironMg": 2.8 },
+      "stores": {
+        "ah": { "packSize": 450, "packLabel": "450g box", "priceEur": 1.19, "productNameNl": "AH Spinazie Deelblokjes 450g" },
+        "lidl": { "packSize": 450, "packLabel": "450g box", "priceEur": 0.99, "productNameNl": "Freshona Diepvries Spinazie" },
+        "jumbo": { "packSize": 450, "packLabel": "450g box", "priceEur": 1.09, "productNameNl": "Jumbo Spinazie Deelblokjes" },
+        "aldi": { "packSize": 450, "packLabel": "450g box", "priceEur": 0.95, "productNameNl": "Aldi Diepvries Spinazie" }
+      }
+    },
+    {
+      "id": "frozen_peas",
+      "name": "Frozen Green Peas",
+      "dutchName": "Diepvries doperwten",
+      "aliases": ["peas", "frozen peas", "doperwten", "diepvries doperwten", "erwten"],
+      "unit": "g",
+      "aisle": "frozen",
+      "storage": "freezer",
+      "isPerishable": false,
+      "shelfLifeDays": 180,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 78, "protein": 5.4, "carbs": 11, "fat": 0.4, "fiber": 5.2, "ironMg": 1.6 },
+      "stores": {
+        "ah": { "packSize": 450, "packLabel": "450g box", "priceEur": 1.29, "productNameNl": "AH Doperwten Diepvries" },
+        "lidl": { "packSize": 450, "packLabel": "450g box", "priceEur": 0.99, "productNameNl": "Freshona Doperwten" },
+        "jumbo": { "packSize": 450, "packLabel": "450g box", "priceEur": 1.19, "productNameNl": "Jumbo Doperwten Diepvries" },
+        "aldi": { "packSize": 450, "packLabel": "450g box", "priceEur": 0.99, "productNameNl": "Aldi Diepvries Doperwten" }
+      }
+    },
+    {
+      "id": "frozen_blueberries",
+      "name": "Frozen Blueberries",
+      "dutchName": "Diepvries blauwe bessen",
+      "aliases": ["blueberries", "berries", "blauwe bessen", "frozen berries", "diepvries fruit"],
+      "unit": "g",
+      "aisle": "frozen",
+      "storage": "freezer",
+      "isPerishable": false,
+      "shelfLifeDays": 180,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 51, "protein": 0.7, "carbs": 11, "fat": 0.3, "fiber": 2.7, "ironMg": 0.3 },
+      "stores": {
+        "ah": { "packSize": 250, "packLabel": "250g box", "priceEur": 2.49, "productNameNl": "AH Blauwe Bessen Diepvries" },
+        "lidl": { "packSize": 300, "packLabel": "300g bag", "priceEur": 1.99, "productNameNl": "Freshona Blauwe Bessen" },
+        "jumbo": { "packSize": 250, "packLabel": "250g box", "priceEur": 2.29, "productNameNl": "Jumbo Blauwe Bessen" },
+        "aldi": { "packSize": 300, "packLabel": "300g bag", "priceEur": 1.99, "productNameNl": "Aldi Blauwe Bessen" }
+      }
+    },
+    {
+      "id": "fresh_spinach",
+      "name": "Fresh Baby Spinach",
+      "dutchName": "Verse spinazie",
+      "aliases": ["fresh spinach", "baby spinach", "verse spinazie", "bladspinazie"],
+      "unit": "g",
+      "aisle": "produce",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 4,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 23, "protein": 2.9, "carbs": 1.4, "fat": 0.4, "fiber": 2.2, "ironMg": 2.7 },
+      "stores": {
+        "ah": { "packSize": 300, "packLabel": "300g bag", "priceEur": 1.79, "productNameNl": "AH Verse Spinazie 300g" },
+        "lidl": { "packSize": 300, "packLabel": "300g bag", "priceEur": 1.39, "productNameNl": "Lidl Verse Spinazie 300g" },
+        "jumbo": { "packSize": 300, "packLabel": "300g bag", "priceEur": 1.59, "productNameNl": "Jumbo Verse Spinazie" },
+        "aldi": { "packSize": 300, "packLabel": "300g bag", "priceEur": 1.39, "productNameNl": "Aldi Verse Spinazie" }
+      }
+    },
+    {
+      "id": "cherry_tomatoes",
+      "name": "Cherry Tomatoes",
+      "dutchName": "Cherrytomaten",
+      "aliases": ["cherry tomatoes", "tomatoes", "tomaten", "cherrytomaten", "tomaatjes"],
+      "unit": "g",
+      "aisle": "produce",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 6,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 18, "protein": 0.9, "carbs": 3.5, "fat": 0.2, "fiber": 1.2, "ironMg": 0.3 },
+      "stores": {
+        "ah": { "packSize": 250, "packLabel": "250g punnet", "priceEur": 1.49, "productNameNl": "AH Cherrytomaten 250g" },
+        "lidl": { "packSize": 250, "packLabel": "250g punnet", "priceEur": 1.19, "productNameNl": "Lidl Cherrytomaten 250g" },
+        "jumbo": { "packSize": 250, "packLabel": "250g punnet", "priceEur": 1.35, "productNameNl": "Jumbo Cherrytomaten" },
+        "aldi": { "packSize": 250, "packLabel": "250g punnet", "priceEur": 1.19, "productNameNl": "Aldi Cherrytomaten" }
+      }
+    },
+    {
+      "id": "bell_pepper",
+      "name": "Bell Peppers",
+      "dutchName": "Paprika (mix)",
+      "aliases": ["bell pepper", "bell peppers", "paprika", "red pepper", "rode paprika", "peppers"],
+      "unit": "pcs",
+      "gramsPerPiece": 160,
+      "aisle": "produce",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 7,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 29, "protein": 1.0, "carbs": 5.5, "fat": 0.3, "fiber": 2.0, "ironMg": 0.4 },
+      "stores": {
+        "ah": { "packSize": 3, "packLabel": "3-pack (500g)", "priceEur": 2.19, "productNameNl": "AH Paprika Mix 3 stuks" },
+        "lidl": { "packSize": 3, "packLabel": "3-pack (500g)", "priceEur": 1.79, "productNameNl": "Lidl Paprika Mix 3 stuks" },
+        "jumbo": { "packSize": 3, "packLabel": "3-pack (500g)", "priceEur": 1.99, "productNameNl": "Jumbo Paprika Mix" },
+        "aldi": { "packSize": 3, "packLabel": "3-pack (500g)", "priceEur": 1.79, "productNameNl": "Aldi Paprika Mix" }
+      }
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "dutchName": "Komkommer",
+      "aliases": ["cucumber", "komkommer"],
+      "unit": "pcs",
+      "gramsPerPiece": 350,
+      "aisle": "produce",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 7,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 13, "protein": 0.6, "carbs": 2.2, "fat": 0.1, "fiber": 0.7, "ironMg": 0.2 },
+      "stores": {
+        "ah": { "packSize": 1, "packLabel": "1 pc (~350g)", "priceEur": 0.99, "productNameNl": "AH Komkommer" },
+        "lidl": { "packSize": 1, "packLabel": "1 pc (~350g)", "priceEur": 0.79, "productNameNl": "Lidl Komkommer" },
+        "jumbo": { "packSize": 1, "packLabel": "1 pc (~350g)", "priceEur": 0.89, "productNameNl": "Jumbo Komkommer" },
+        "aldi": { "packSize": 1, "packLabel": "1 pc (~350g)", "priceEur": 0.79, "productNameNl": "Aldi Komkommer" }
+      }
+    },
+    {
+      "id": "carrots",
+      "name": "Carrots",
+      "dutchName": "Winterpeen / wortels",
+      "aliases": ["carrots", "carrot", "wortel", "wortels", "winterpeen", "peen"],
+      "unit": "g",
+      "aisle": "produce",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 14,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 35, "protein": 0.9, "carbs": 7.0, "fat": 0.2, "fiber": 2.8, "ironMg": 0.3 },
+      "stores": {
+        "ah": { "packSize": 1000, "packLabel": "1kg bag", "priceEur": 1.39, "productNameNl": "AH Winterpeen 1kg" },
+        "lidl": { "packSize": 1000, "packLabel": "1kg bag", "priceEur": 1.09, "productNameNl": "Lidl Wortels 1kg" },
+        "jumbo": { "packSize": 1000, "packLabel": "1kg bag", "priceEur": 1.25, "productNameNl": "Jumbo Wortels 1kg" },
+        "aldi": { "packSize": 1000, "packLabel": "1kg bag", "priceEur": 1.09, "productNameNl": "Aldi Wortels 1kg" }
+      }
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "dutchName": "Broccoli",
+      "aliases": ["broccoli"],
+      "unit": "g",
+      "aisle": "produce",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 6,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 31, "protein": 2.8, "carbs": 4.0, "fat": 0.4, "fiber": 2.9, "ironMg": 0.8 },
+      "stores": {
+        "ah": { "packSize": 500, "packLabel": "500g head", "priceEur": 1.59, "productNameNl": "AH Broccoli 500g" },
+        "lidl": { "packSize": 500, "packLabel": "500g head", "priceEur": 1.29, "productNameNl": "Lidl Broccoli 500g" },
+        "jumbo": { "packSize": 500, "packLabel": "500g head", "priceEur": 1.45, "productNameNl": "Jumbo Broccoli 500g" },
+        "aldi": { "packSize": 500, "packLabel": "500g head", "priceEur": 1.25, "productNameNl": "Aldi Broccoli 500g" }
+      }
+    },
+    {
+      "id": "paksoi",
+      "name": "Bok Choy (Paksoi)",
+      "dutchName": "Paksoi",
+      "aliases": ["paksoi", "bok choy", "pak choi"],
+      "unit": "g",
+      "aisle": "produce",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 5,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 15, "protein": 1.5, "carbs": 1.5, "fat": 0.2, "fiber": 1.2, "ironMg": 0.8 },
+      "stores": {
+        "ah": { "packSize": 400, "packLabel": "400g head", "priceEur": 1.49, "productNameNl": "AH Paksoi" },
+        "lidl": { "packSize": 400, "packLabel": "400g head", "priceEur": 1.19, "productNameNl": "Lidl Verse Paksoi" },
+        "jumbo": { "packSize": 400, "packLabel": "400g head", "priceEur": 1.39, "productNameNl": "Jumbo Paksoi" },
+        "aldi": { "packSize": 400, "packLabel": "400g head", "priceEur": 1.19, "productNameNl": "Aldi Paksoi" }
+      }
+    },
+    {
+      "id": "mushrooms",
+      "name": "Button Mushrooms",
+      "dutchName": "Witte champignons",
+      "aliases": ["mushrooms", "champignons", "kastanjechampignons"],
+      "unit": "g",
+      "aisle": "produce",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 5,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 22, "protein": 3.1, "carbs": 1.0, "fat": 0.3, "fiber": 1.5, "ironMg": 0.5 },
+      "stores": {
+        "ah": { "packSize": 250, "packLabel": "250g punnet", "priceEur": 1.39, "productNameNl": "AH Witte Champignons 250g" },
+        "lidl": { "packSize": 250, "packLabel": "250g punnet", "priceEur": 1.09, "productNameNl": "Lidl Champignons 250g" },
+        "jumbo": { "packSize": 250, "packLabel": "250g punnet", "priceEur": 1.25, "productNameNl": "Jumbo Champignons 250g" },
+        "aldi": { "packSize": 250, "packLabel": "250g punnet", "priceEur": 1.09, "productNameNl": "Aldi Champignons 250g" }
+      }
+    },
+    {
+      "id": "potatoes",
+      "name": "Floury Potatoes",
+      "dutchName": "Kruimige aardappelen",
+      "aliases": ["potatoes", "potato", "aardappelen", "aardappels", "kruimige aardappelen"],
+      "unit": "g",
+      "aisle": "produce",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 21,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 77, "protein": 2.0, "carbs": 16, "fat": 0.1, "fiber": 2.0, "ironMg": 0.6 },
+      "stores": {
+        "ah": { "packSize": 1000, "packLabel": "1kg bag", "priceEur": 1.89, "productNameNl": "AH Kruimige Aardappelen 1kg" },
+        "lidl": { "packSize": 1000, "packLabel": "1kg bag", "priceEur": 1.49, "productNameNl": "Lidl Aardappelen 1kg" },
+        "jumbo": { "packSize": 1000, "packLabel": "1kg bag", "priceEur": 1.69, "productNameNl": "Jumbo Aardappelen 1kg" },
+        "aldi": { "packSize": 1000, "packLabel": "1kg bag", "priceEur": 1.49, "productNameNl": "Aldi Aardappelen 1kg" }
+      }
+    },
+    {
+      "id": "sweet_potato",
+      "name": "Sweet Potatoes",
+      "dutchName": "Zoete aardappelen",
+      "aliases": ["sweet potato", "sweet potatoes", "zoete aardappel", "zoete aardappelen"],
+      "unit": "g",
+      "aisle": "produce",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 14,
+      "pantryStaple": false,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 86, "protein": 1.6, "carbs": 18, "fat": 0.1, "fiber": 3.0, "ironMg": 0.6 },
+      "stores": {
+        "ah": { "packSize": 750, "packLabel": "750g bag", "priceEur": 2.19, "productNameNl": "AH Zoete Aardappel 750g" },
+        "lidl": { "packSize": 750, "packLabel": "750g bag", "priceEur": 1.79, "productNameNl": "Lidl Zoete Aardappel 750g" },
+        "jumbo": { "packSize": 750, "packLabel": "750g bag", "priceEur": 1.99, "productNameNl": "Jumbo Zoete Aardappel" },
+        "aldi": { "packSize": 750, "packLabel": "750g bag", "priceEur": 1.79, "productNameNl": "Aldi Zoete Aardappel" }
+      }
+    },
+    {
+      "id": "yellow_onion",
+      "name": "Yellow Onions",
+      "dutchName": "Gele uien",
+      "aliases": ["onion", "onions", "ui", "uien", "gele uien", "rode ui"],
+      "unit": "pcs",
+      "gramsPerPiece": 110,
+      "aisle": "produce",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 30,
+      "pantryStaple": true,
+      "isVegetable": true,
+      "nutritionPer100g": { "kcal": 40, "protein": 1.1, "carbs": 8.0, "fat": 0.1, "fiber": 1.7, "ironMg": 0.2 },
+      "stores": {
+        "ah": { "packSize": 8, "packLabel": "1kg net (~8 pcs)", "priceEur": 1.29, "productNameNl": "AH Gele Uien 1kg" },
+        "lidl": { "packSize": 8, "packLabel": "1kg net (~8 pcs)", "priceEur": 0.99, "productNameNl": "Lidl Gele Uien 1kg" },
+        "jumbo": { "packSize": 8, "packLabel": "1kg net (~8 pcs)", "priceEur": 1.15, "productNameNl": "Jumbo Gele Uien 1kg" },
+        "aldi": { "packSize": 8, "packLabel": "1kg net (~8 pcs)", "priceEur": 0.99, "productNameNl": "Aldi Gele Uien 1kg" }
+      }
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "dutchName": "Knoflook",
+      "aliases": ["garlic", "knoflook", "garlic clove", "garlic cloves", "teentje knoflook"],
+      "unit": "pcs",
+      "gramsPerPiece": 5,
+      "aisle": "produce",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 45,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 149, "protein": 6.4, "carbs": 30, "fat": 0.5, "fiber": 2.1, "ironMg": 1.7 },
+      "stores": {
+        "ah": { "packSize": 24, "packLabel": "3 bulbs (~24 cloves)", "priceEur": 1.19, "productNameNl": "AH Knoflook 3 stuks" },
+        "lidl": { "packSize": 24, "packLabel": "3 bulbs (~24 cloves)", "priceEur": 0.89, "productNameNl": "Lidl Knoflook netje" },
+        "jumbo": { "packSize": 24, "packLabel": "3 bulbs (~24 cloves)", "priceEur": 1.09, "productNameNl": "Jumbo Knoflook 3 stuks" },
+        "aldi": { "packSize": 24, "packLabel": "3 bulbs (~24 cloves)", "priceEur": 0.89, "productNameNl": "Aldi Knoflook" }
+      }
+    },
+    {
+      "id": "bananas",
+      "name": "Bananas",
+      "dutchName": "Bananen",
+      "aliases": ["banana", "bananas", "banaan", "bananen"],
+      "unit": "pcs",
+      "gramsPerPiece": 120,
+      "aisle": "produce",
+      "storage": "pantry",
+      "isPerishable": true,
+      "shelfLifeDays": 5,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 89, "protein": 1.1, "carbs": 20, "fat": 0.3, "fiber": 2.6, "ironMg": 0.3 },
+      "stores": {
+        "ah": { "packSize": 6, "packLabel": "1kg bunch (~6 pcs)", "priceEur": 1.69, "productNameNl": "AH Bananen 1kg" },
+        "lidl": { "packSize": 6, "packLabel": "1kg bunch (~6 pcs)", "priceEur": 1.39, "productNameNl": "Lidl Bananen 1kg" },
+        "jumbo": { "packSize": 6, "packLabel": "1kg bunch (~6 pcs)", "priceEur": 1.55, "productNameNl": "Jumbo Bananen 1kg" },
+        "aldi": { "packSize": 6, "packLabel": "1kg bunch (~6 pcs)", "priceEur": 1.39, "productNameNl": "Aldi Bananen 1kg" }
+      }
+    },
+    {
+      "id": "apples",
+      "name": "Elstar Apples",
+      "dutchName": "Elstar appels",
+      "aliases": ["apple", "apples", "appel", "appels", "elstar"],
+      "unit": "pcs",
+      "gramsPerPiece": 150,
+      "aisle": "produce",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 12,
+      "pantryStaple": false,
+      "nutritionPer100g": { "kcal": 52, "protein": 0.3, "carbs": 12, "fat": 0.2, "fiber": 2.4, "ironMg": 0.1 },
+      "stores": {
+        "ah": { "packSize": 6, "packLabel": "1kg bag (~6 pcs)", "priceEur": 1.99, "productNameNl": "AH Elstar Appels 1kg" },
+        "lidl": { "packSize": 6, "packLabel": "1kg bag (~6 pcs)", "priceEur": 1.59, "productNameNl": "Lidl Elstar Appels 1kg" },
+        "jumbo": { "packSize": 6, "packLabel": "1kg bag (~6 pcs)", "priceEur": 1.79, "productNameNl": "Jumbo Elstar Appels" },
+        "aldi": { "packSize": 6, "packLabel": "1kg bag (~6 pcs)", "priceEur": 1.59, "productNameNl": "Aldi Elstar Appels" }
+      }
+    },
+    {
+      "id": "avocado",
+      "name": "Ripe Avocado",
+      "dutchName": "Avocado eetrijp",
+      "aliases": ["avocado", "avocados"],
+      "unit": "pcs",
+      "gramsPerPiece": 150,
+      "aisle": "produce",
+      "storage": "fridge",
+      "isPerishable": true,
+      "shelfLifeDays": 4,
+      "pantryStaple": false,
+      "isHealthyFat": true,
+      "nutritionPer100g": { "kcal": 160, "protein": 2.0, "carbs": 2.0, "fat": 15, "fiber": 6.7, "ironMg": 0.6 },
+      "stores": {
+        "ah": { "packSize": 2, "packLabel": "2 pcs pack", "priceEur": 2.49, "productNameNl": "AH Avocado Eetrijp 2 stuks" },
+        "lidl": { "packSize": 2, "packLabel": "2 pcs pack", "priceEur": 1.99, "productNameNl": "Lidl Avocado 2 stuks" },
+        "jumbo": { "packSize": 2, "packLabel": "2 pcs pack", "priceEur": 2.29, "productNameNl": "Jumbo Avocado 2 stuks" },
+        "aldi": { "packSize": 2, "packLabel": "2 pcs pack", "priceEur": 1.99, "productNameNl": "Aldi Avocado 2 stuks" }
+      }
+    },
+    {
+      "id": "olive_oil",
+      "name": "Olive Oil",
+      "dutchName": "Olijfolie mild",
+      "aliases": ["olive oil", "olijfolie", "oil", "olie", "cooking oil"],
+      "unit": "ml",
+      "aisle": "spices_oils",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "isHealthyFat": true,
+      "nutritionPer100g": { "kcal": 884, "protein": 0, "carbs": 0, "fat": 100, "fiber": 0, "ironMg": 0.5 },
+      "stores": {
+        "ah": { "packSize": 500, "packLabel": "500ml bottle", "priceEur": 4.99, "productNameNl": "AH Olijfolie Mild 500ml" },
+        "lidl": { "packSize": 500, "packLabel": "500ml bottle", "priceEur": 4.29, "productNameNl": "Primadonna Olijfolie 500ml" },
+        "jumbo": { "packSize": 500, "packLabel": "500ml bottle", "priceEur": 4.69, "productNameNl": "Jumbo Olijfolie 500ml" },
+        "aldi": { "packSize": 500, "packLabel": "500ml bottle", "priceEur": 4.29, "productNameNl": "Bellasan Olijfolie 500ml" }
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "name": "Soy Sauce (Ketjap / Kikkoman style)",
+      "dutchName": "Sojasaus",
+      "aliases": ["soy sauce", "sojasaus", "ketjap", "ketjap manis"],
+      "unit": "ml",
+      "aisle": "spices_oils",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 60, "protein": 7.0, "carbs": 6.0, "fat": 0, "fiber": 0.8, "ironMg": 1.4 },
+      "stores": {
+        "ah": { "packSize": 250, "packLabel": "250ml bottle", "priceEur": 1.49, "productNameNl": "AH Sojasaus 250ml" },
+        "lidl": { "packSize": 250, "packLabel": "250ml bottle", "priceEur": 1.19, "productNameNl": "Vitasia Sojasaus" },
+        "jumbo": { "packSize": 250, "packLabel": "250ml bottle", "priceEur": 1.35, "productNameNl": "Jumbo Sojasaus" },
+        "aldi": { "packSize": 250, "packLabel": "250ml bottle", "priceEur": 1.19, "productNameNl": "Asia Green Sojasaus" }
+      }
+    },
+    {
+      "id": "curry_spice",
+      "name": "Curry Powder / Spice Mix",
+      "dutchName": "Kerriepoeder / garam masala",
+      "aliases": ["curry powder", "kerrie", "kerriepoeder", "garam masala", "curry spice", "paprika powder", "cumin", "komijn"],
+      "unit": "g",
+      "aisle": "spices_oils",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 325, "protein": 14, "carbs": 55, "fat": 14, "fiber": 33, "ironMg": 19 },
+      "stores": {
+        "ah": { "packSize": 45, "packLabel": "45g jar", "priceEur": 1.29, "productNameNl": "AH Kerriepoeder" },
+        "lidl": { "packSize": 50, "packLabel": "50g jar", "priceEur": 0.89, "productNameNl": "Kania Kerriepoeder" },
+        "jumbo": { "packSize": 45, "packLabel": "45g jar", "priceEur": 1.15, "productNameNl": "Jumbo Kerriepoeder" },
+        "aldi": { "packSize": 50, "packLabel": "50g jar", "priceEur": 0.89, "productNameNl": "Le Gusto Kerrie" }
+      }
+    },
+    {
+      "id": "cinnamon",
+      "name": "Ground Cinnamon",
+      "dutchName": "Gemalen kaneel",
+      "aliases": ["cinnamon", "kaneel", "gemalen kaneel"],
+      "unit": "g",
+      "aisle": "spices_oils",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 247, "protein": 4.0, "carbs": 50, "fat": 1.2, "fiber": 53, "ironMg": 8.3 },
+      "stores": {
+        "ah": { "packSize": 40, "packLabel": "40g jar", "priceEur": 1.19, "productNameNl": "AH Gemalen Kaneel" },
+        "lidl": { "packSize": 45, "packLabel": "45g jar", "priceEur": 0.79, "productNameNl": "Kania Kaneel" },
+        "jumbo": { "packSize": 40, "packLabel": "40g jar", "priceEur": 1.05, "productNameNl": "Jumbo Kaneel" },
+        "aldi": { "packSize": 45, "packLabel": "45g jar", "priceEur": 0.79, "productNameNl": "Le Gusto Kaneel" }
+      }
+    },
+    {
+      "id": "veg_stock_cubes",
+      "name": "Vegetable Stock Cubes",
+      "dutchName": "Groentebouillonblokjes",
+      "aliases": ["stock cube", "bouillon", "groentebouillon", "vegetable stock", "broth"],
+      "unit": "pcs",
+      "gramsPerPiece": 10,
+      "aisle": "spices_oils",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 220, "protein": 8, "carbs": 28, "fat": 8, "fiber": 2, "ironMg": 1.0 },
+      "stores": {
+        "ah": { "packSize": 12, "packLabel": "12 cubes", "priceEur": 0.89, "productNameNl": "AH Groentebouillonblokjes" },
+        "lidl": { "packSize": 12, "packLabel": "12 cubes", "priceEur": 0.69, "productNameNl": "Kania Groentebouillon" },
+        "jumbo": { "packSize": 12, "packLabel": "12 cubes", "priceEur": 0.79, "productNameNl": "Jumbo Groentebouillon" },
+        "aldi": { "packSize": 12, "packLabel": "12 cubes", "priceEur": 0.69, "productNameNl": "Le Gusto Bouillonblokjes" }
+      }
+    },
+    {
+      "id": "italian_herbs",
+      "name": "Dried Italian Herbs",
+      "dutchName": "Italiaanse kruiden",
+      "aliases": ["italian herbs", "italiaanse kruiden", "oregano", "basil", "herbs", "chili flakes", "paprikapoeder"],
+      "unit": "g",
+      "aisle": "spices_oils",
+      "storage": "pantry",
+      "isPerishable": false,
+      "shelfLifeDays": 365,
+      "pantryStaple": true,
+      "nutritionPer100g": { "kcal": 265, "protein": 9, "carbs": 42, "fat": 4, "fiber": 40, "ironMg": 36 },
+      "stores": {
+        "ah": { "packSize": 20, "packLabel": "20g jar", "priceEur": 1.19, "productNameNl": "AH Italiaanse Kruiden" },
+        "lidl": { "packSize": 25, "packLabel": "25g jar", "priceEur": 0.79, "productNameNl": "Kania Italiaanse Kruiden" },
+        "jumbo": { "packSize": 20, "packLabel": "20g jar", "priceEur": 0.99, "productNameNl": "Jumbo Italiaanse Kruiden" },
+        "aldi": { "packSize": 25, "packLabel": "25g jar", "priceEur": 0.79, "productNameNl": "Le Gusto Italiaanse Kruiden" }
+      }
+    }
+  ]
+}

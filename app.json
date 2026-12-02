@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "MaasPrep",
+    "slug": "maastricht-mealprep",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "maasprep",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "nl.maastricht.maasprep",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Select recipe screenshots or photos to import recipes into your personal library.",
+        "NSCameraUsageDescription": "Take a photo of a printed or handwritten recipe to import it."
+      }
+    },
+    "android": {
+      "package": "nl.maastricht.maasprep",
+      "adaptiveIcon": {
+        "backgroundColor": "#1B4332"
+      },
+      "permissions": [
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow MaasPrep to access your photos to import recipe screenshots."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

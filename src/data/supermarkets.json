@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "city": "Maastricht",
+  "country": "NL",
+  "supermarkets": [
+    {
+      "id": "lidl",
+      "name": "Lidl",
+      "shortName": "Lidl",
+      "color": "#0050AA",
+      "accentBg": "#E6F0FA",
+      "priceTier": "budget",
+      "maastrichtLocations": ["Scharnerweg", "Brusselse Poort", "Voltaplein"],
+      "notes": "Lowest overall prices for produce, dairy, and pantry staples."
+    },
+    {
+      "id": "aldi",
+      "name": "Aldi",
+      "shortName": "Aldi",
+      "color": "#003B71",
+      "accentBg": "#E7EEF5",
+      "priceTier": "budget",
+      "maastrichtLocations": ["Caberg", "Heer", "De Heeg"],
+      "notes": "Budget basics, cheap canned beans, pasta, and frozen vegetables."
+    },
+    {
+      "id": "jumbo",
+      "name": "Jumbo",
+      "shortName": "Jumbo",
+      "color": "#D99B00",
+      "accentBg": "#FEF7E0",
+      "priceTier": "mid",
+      "maastrichtLocations": ["Frankenstraat", "Malberg", "De Heeg"],
+      "notes": "Wide assortment with solid student-friendly house brand pricing."
+    },
+    {
+      "id": "ah",
+      "name": "Albert Heijn",
+      "shortName": "AH",
+      "color": "#00A0E2",
+      "accentBg": "#E5F6FD",
+      "priceTier": "standard",
+      "maastrichtLocations": ["Helmstraat", "Stationsstraat", "Brusselse Poort", "Scharn"],
+      "notes": "Convenient central Maastricht locations with Prijsfavorieten basics."
+    }
+  ],
+  "aisles": [
+    { "id": "produce", "label": "Produce", "dutchLabel": "Groente & Fruit", "order": 1, "icon": "leaf-outline" },
+    { "id": "bakery", "label": "Bakery", "dutchLabel": "Brood & Bakkerij", "order": 2, "icon": "cafe-outline" },
+    { "id": "dairy_eggs", "label": "Dairy & Eggs", "dutchLabel": "Zuivel & Eieren", "order": 3, "icon": "water-outline" },
+    { "id": "protein", "label": "Meat, Fish & Plant Protein", "dutchLabel": "Vlees, Vis & Vega", "order": 4, "icon": "restaurant-outline" },
+    { "id": "frozen", "label": "Frozen", "dutchLabel": "Diepvries", "order": 5, "icon": "snow-outline" },
+    { "id": "canned_jars", "label": "Canned & Jars", "dutchLabel": "Conserven & Sauzen", "order": 6, "icon": "cube-outline" },
+    { "id": "grains_pantry", "label": "Grains & Dry Pantry", "dutchLabel": "Pasta, Rijst & Ontbijt", "order": 7, "icon": "basket-outline" },
+    { "id": "spices_oils", "label": "Oils & Seasonings", "dutchLabel": "Olie & Kruiden", "order": 8, "icon": "flask-outline" }
+  ]
+}

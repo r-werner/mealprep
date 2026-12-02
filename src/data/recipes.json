@@ -1,0 +1,893 @@
+{
+  "schemaVersion": "1.0.0",
+  "region": "Maastricht, NL",
+  "lastUpdated": "2026-12-01",
+  "recipes": [
+    {
+      "id": "oatmeal-pb-banana",
+      "title": "Peanut Butter Banana Oats",
+      "dutchSubtitle": "Havermout met banaan & pindakaas",
+      "description": "Warm, filling Dutch student breakfast with slow-release carbs, protein, and zero dishes to scrub.",
+      "slots": ["breakfast"],
+      "effort": "low",
+      "activePrepMinutes": 6,
+      "totalMinutes": 8,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": [],
+      "equipmentAnyOf": ["stove", "microwave"],
+      "tags": ["vegetarian", "budget-hero", "exam-fuel", "high-fiber"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "rolled_oats", "amount": 60, "unit": "g" },
+        { "ingredientId": "milk", "amount": 250, "unit": "ml" },
+        { "ingredientId": "bananas", "amount": 1, "unit": "pcs", "prepNote": "sliced" },
+        { "ingredientId": "peanut_butter", "amount": 20, "unit": "g" },
+        { "ingredientId": "cinnamon", "amount": 2, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Combine 60g rolled oats, 250ml milk, and 2g cinnamon in a small saucepan or microwave-safe bowl." },
+        { "order": 2, "instruction": "Simmer gently on the stove (or microwave on high in 1-minute bursts), stirring once until thick and creamy.", "timerSeconds": 240, "timerLabel": "Cook oats" },
+        { "order": 3, "instruction": "Top with 1 sliced banana and swirl 20g 100% peanut butter on top while hot." }
+      ]
+    },
+    {
+      "id": "kwark-berry-bowl",
+      "title": "Dutch Kwark & Berry Power Bowl",
+      "dutchSubtitle": "Magere kwark met blauwe bessen & havermout",
+      "description": "Classic Dutch high-protein breakfast bowl: 25g+ protein in 3 minutes flat with zero cooking.",
+      "slots": ["breakfast", "snack"],
+      "effort": "low",
+      "activePrepMinutes": 3,
+      "totalMinutes": 3,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": ["freezer"],
+      "tags": ["vegetarian", "high-protein", "no-cook", "exam-fuel"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "kwark", "amount": 250, "unit": "g" },
+        { "ingredientId": "frozen_blueberries", "amount": 75, "unit": "g" },
+        { "ingredientId": "rolled_oats", "amount": 35, "unit": "g" },
+        { "ingredientId": "walnuts", "amount": 15, "unit": "g", "prepNote": "roughly chopped" },
+        { "ingredientId": "honey", "amount": 10, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Scoop 250g cold Dutch kwark into a bowl." },
+        { "order": 2, "instruction": "Add 75g frozen blueberries (or defrost 30 seconds if you prefer them soft) and sprinkle 35g rolled oats for crunch." },
+        { "order": 3, "instruction": "Finish with 15g chopped walnuts and a 10ml drizzle of honey." }
+      ]
+    },
+    {
+      "id": "spinach-cheese-omelet",
+      "title": "Spinach & Gouda Omelet on Toast",
+      "dutchSubtitle": "Spinazie-kaas omelet op volkorenbrood",
+      "description": "Savory iron- and protein-rich breakfast that uses up leftover fresh spinach and grated Gouda.",
+      "slots": ["breakfast", "lunch"],
+      "effort": "low",
+      "activePrepMinutes": 8,
+      "totalMinutes": 10,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": ["stove"],
+      "tags": ["vegetarian", "high-protein", "one-pan"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "eggs", "amount": 3, "unit": "pcs" },
+        { "ingredientId": "fresh_spinach", "amount": 60, "unit": "g" },
+        { "ingredientId": "gouda_cheese", "amount": 30, "unit": "g" },
+        { "ingredientId": "whole_wheat_bread", "amount": 2, "unit": "pcs" },
+        { "ingredientId": "olive_oil", "amount": 10, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Whisk 3 eggs with a pinch of salt and black pepper in a mug or bowl." },
+        { "order": 2, "instruction": "Heat 10ml olive oil in a frying pan over medium heat and wilt 60g fresh spinach.", "timerSeconds": 90, "timerLabel": "Wilt spinach" },
+        { "order": 3, "instruction": "Pour in the eggs, scatter 30g grated Gouda on top, and cook covered until set.", "timerSeconds": 240, "timerLabel": "Cook omelet" },
+        { "order": 4, "instruction": "Fold the omelet and serve immediately over 2 slices of whole wheat bread." }
+      ]
+    },
+    {
+      "id": "overnight-apple-oats",
+      "title": "Apple Cinnamon Overnight Oats",
+      "dutchSubtitle": "Overnight oats met appel & kaneel",
+      "description": "Prep 2 jars in 5 minutes at night so you can grab breakfast right before an 8:30 lecture at UM.",
+      "slots": ["breakfast"],
+      "effort": "low",
+      "activePrepMinutes": 5,
+      "totalMinutes": 5,
+      "baseServings": 2,
+      "batchFriendly": true,
+      "leftoverDays": 3,
+      "equipment": [],
+      "tags": ["vegetarian", "no-cook", "batch-prep", "budget-hero"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "rolled_oats", "amount": 110, "unit": "g" },
+        { "ingredientId": "milk", "amount": 250, "unit": "ml" },
+        { "ingredientId": "kwark", "amount": 150, "unit": "g" },
+        { "ingredientId": "apples", "amount": 1, "unit": "pcs", "prepNote": "diced small" },
+        { "ingredientId": "peanut_butter", "amount": 20, "unit": "g" },
+        { "ingredientId": "cinnamon", "amount": 3, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Divide 110g oats, 250ml milk, 150g kwark, and 3g cinnamon evenly between 2 jars or containers." },
+        { "order": 2, "instruction": "Stir thoroughly so no dry oats sit at the bottom." },
+        { "order": 3, "instruction": "Top with 1 diced Elstar apple and 20g peanut butter. Refrigerate overnight (keeps up to 3 days)." }
+      ]
+    },
+    {
+      "id": "egg-avocado-toast",
+      "title": "Soft-Boiled Egg & Avocado Toast",
+      "dutchSubtitle": "Gekookt ei & avocado op volkorenbrood",
+      "description": "Healthy fats and sustained energy for long library sessions with juicy cherry tomatoes.",
+      "slots": ["breakfast", "lunch"],
+      "effort": "low",
+      "activePrepMinutes": 6,
+      "totalMinutes": 10,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": ["stove"],
+      "tags": ["vegetarian", "healthy-fats", "exam-fuel"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "eggs", "amount": 2, "unit": "pcs" },
+        { "ingredientId": "whole_wheat_bread", "amount": 2, "unit": "pcs" },
+        { "ingredientId": "avocado", "amount": 0.5, "unit": "pcs", "prepNote": "mashed" },
+        { "ingredientId": "cherry_tomatoes", "amount": 60, "unit": "g", "prepNote": "halved" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Bring a small pot of water to a boil and gently lower in 2 eggs. Boil for jammy yolks.", "timerSeconds": 420, "timerLabel": "Boil eggs (7 min)" },
+        { "order": 2, "instruction": "Cool eggs under cold tap water for 30 seconds, peel, and slice." },
+        { "order": 3, "instruction": "Mash half an avocado onto 2 slices of toasted whole wheat bread, top with egg slices and 60g halved cherry tomatoes." }
+      ]
+    },
+    {
+      "id": "green-protein-smoothie",
+      "title": "Green Kwark & Banana Smoothie",
+      "dutchSubtitle": "Groene eiwitsmoothie met spinazie",
+      "description": "Sneak a full portion of leafy greens into a creamy sweet breakfast smoothie in under 5 minutes.",
+      "slots": ["breakfast", "snack"],
+      "effort": "low",
+      "activePrepMinutes": 4,
+      "totalMinutes": 4,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": ["blender", "freezer"],
+      "tags": ["vegetarian", "high-protein", "quick", "iron-rich"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "frozen_spinach", "amount": 80, "unit": "g" },
+        { "ingredientId": "bananas", "amount": 1, "unit": "pcs" },
+        { "ingredientId": "kwark", "amount": 150, "unit": "g" },
+        { "ingredientId": "milk", "amount": 200, "unit": "ml" },
+        { "ingredientId": "rolled_oats", "amount": 30, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Add 200ml milk, 150g kwark, 80g frozen spinach, 1 peeled banana, and 30g oats to the blender." },
+        { "order": 2, "instruction": "Blend on high until completely smooth and bright green.", "timerSeconds": 60, "timerLabel": "Blend smoothie" },
+        { "order": 3, "instruction": "Pour into a travel cup or glass and drink chilled." }
+      ]
+    },
+    {
+      "id": "pesto-mozzarella-tosti",
+      "title": "Pesto, Tomato & Mozzarella Tosti",
+      "dutchSubtitle": "Pesto-mozzarella tosti uit de pan",
+      "description": "Upgraded Dutch student tosti sharing pesto, mozzarella, and cherry tomatoes with dinner pasta.",
+      "slots": ["lunch"],
+      "effort": "low",
+      "activePrepMinutes": 5,
+      "totalMinutes": 9,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": [],
+      "equipmentAnyOf": ["stove", "air_fryer"],
+      "tags": ["vegetarian", "quick", "budget-hero"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "whole_wheat_bread", "amount": 2, "unit": "pcs" },
+        { "ingredientId": "green_pesto", "amount": 25, "unit": "g" },
+        { "ingredientId": "mozzarella", "amount": 60, "unit": "g", "prepNote": "sliced" },
+        { "ingredientId": "cherry_tomatoes", "amount": 50, "unit": "g", "prepNote": "thinly sliced" },
+        { "ingredientId": "fresh_spinach", "amount": 30, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Spread 25g green pesto across 2 slices of whole wheat bread." },
+        { "order": 2, "instruction": "Layer 60g sliced mozzarella, 50g sliced cherry tomatoes, and 30g fresh spinach between the slices." },
+        { "order": 3, "instruction": "Toast in a dry pan on medium heat (3 min per side) or in an air fryer at 190°C until golden and melted.", "timerSeconds": 360, "timerLabel": "Grill tosti", "tempC": 190 }
+      ]
+    },
+    {
+      "id": "hummus-paprika-broodje",
+      "title": "Hummus, Bell Pepper & Spinach Sandwich",
+      "dutchSubtitle": "Volkoren broodje hummus, paprika & spinazie",
+      "description": "Zero-cook library lunch packed with crunch, plant fiber, and zero mess to pack in foil.",
+      "slots": ["lunch"],
+      "effort": "low",
+      "activePrepMinutes": 5,
+      "totalMinutes": 5,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": [],
+      "tags": ["vegan", "no-cook", "budget-hero", "high-fiber"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "whole_wheat_bread", "amount": 3, "unit": "pcs" },
+        { "ingredientId": "hummus", "amount": 60, "unit": "g" },
+        { "ingredientId": "bell_pepper", "amount": 0.5, "unit": "pcs", "prepNote": "sliced into strips" },
+        { "ingredientId": "cucumber", "amount": 0.25, "unit": "pcs", "prepNote": "sliced" },
+        { "ingredientId": "fresh_spinach", "amount": 40, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Spread 60g hummus generously across 3 slices of whole wheat bread." },
+        { "order": 2, "instruction": "Layer half a sliced bell pepper, a quarter sliced cucumber, and 40g fresh baby spinach." },
+        { "order": 3, "instruction": "Season with black pepper, assemble into sandwiches, and slice diagonally." }
+      ]
+    },
+    {
+      "id": "tuna-corn-wraps",
+      "title": "Speedy Tuna & Sweetcorn Wraps",
+      "dutchSubtitle": "Tonijn-maïs wraps met kwarkdressing",
+      "description": "High-protein no-cook wraps using Dutch kwark instead of heavy mayo for 35g+ protein.",
+      "slots": ["lunch"],
+      "effort": "low",
+      "activePrepMinutes": 6,
+      "totalMinutes": 6,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": [],
+      "tags": ["high-protein", "no-cook", "exam-fuel", "healthy-fats"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "tortilla_wraps", "amount": 2, "unit": "pcs" },
+        { "ingredientId": "canned_tuna", "amount": 80, "unit": "g", "prepNote": "drained" },
+        { "ingredientId": "canned_sweetcorn", "amount": 75, "unit": "g", "prepNote": "drained" },
+        { "ingredientId": "kwark", "amount": 45, "unit": "g" },
+        { "ingredientId": "cucumber", "amount": 0.25, "unit": "pcs", "prepNote": "diced" },
+        { "ingredientId": "fresh_spinach", "amount": 40, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Mix 80g drained tuna, 75g sweetcorn, 45g kwark, and diced cucumber with salt and pepper in a bowl." },
+        { "order": 2, "instruction": "Lay 40g fresh spinach down the center of 2 whole wheat wraps and spoon the tuna mix on top." },
+        { "order": 3, "instruction": "Roll tightly, tucking in the ends, and slice in half." }
+      ]
+    },
+    {
+      "id": "egg-fried-rice-peas",
+      "title": "12-Minute Egg & Pea Fried Rice",
+      "dutchSubtitle": "Snelle gebakken rijst met ei & doperwten",
+      "description": "Ultimate budget pantry-clearer using leftover rice, frozen peas, eggs, and soy sauce.",
+      "slots": ["lunch", "dinner"],
+      "effort": "low",
+      "activePrepMinutes": 10,
+      "totalMinutes": 14,
+      "baseServings": 2,
+      "batchFriendly": true,
+      "leftoverDays": 2,
+      "equipment": ["stove"],
+      "tags": ["vegetarian", "budget-hero", "one-pan", "pantry-friendly"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "basmati_rice", "amount": 160, "unit": "g" },
+        { "ingredientId": "eggs", "amount": 3, "unit": "pcs" },
+        { "ingredientId": "frozen_peas", "amount": 150, "unit": "g" },
+        { "ingredientId": "carrots", "amount": 120, "unit": "g", "prepNote": "finely diced" },
+        { "ingredientId": "yellow_onion", "amount": 1, "unit": "pcs", "prepNote": "diced" },
+        { "ingredientId": "garlic", "amount": 2, "unit": "pcs", "prepNote": "minced" },
+        { "ingredientId": "soy_sauce", "amount": 25, "unit": "ml" },
+        { "ingredientId": "olive_oil", "amount": 15, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Cook 160g basmati rice in 320ml boiling water (or use leftover cooked rice).", "timerSeconds": 600, "timerLabel": "Boil rice" },
+        { "order": 2, "instruction": "Heat 15ml oil in a large pan. Stir-fry 1 diced onion, 120g diced carrots, and 2 minced garlic cloves until tender.", "timerSeconds": 240, "timerLabel": "Stir-fry veggies" },
+        { "order": 3, "instruction": "Push veggies aside, crack in 3 eggs and scramble until just set." },
+        { "order": 4, "instruction": "Toss in cooked rice, 150g frozen peas, and 25ml soy sauce. Fry on high heat for 3 minutes until piping hot.", "timerSeconds": 180, "timerLabel": "Crisp fried rice" }
+      ]
+    },
+    {
+      "id": "mediterranean-couscous-bowl",
+      "title": "5-Minute Feta & Chickpea Couscous",
+      "dutchSubtitle": "Couscoussalade met feta, komkommer & kikkererwten",
+      "description": "Kettle-friendly prep-ahead lunch that packs beautifully for campus days with zero reheating needed.",
+      "slots": ["lunch"],
+      "effort": "low",
+      "activePrepMinutes": 8,
+      "totalMinutes": 10,
+      "baseServings": 2,
+      "batchFriendly": true,
+      "leftoverDays": 3,
+      "equipment": [],
+      "equipmentAnyOf": ["stove", "microwave"],
+      "tags": ["vegetarian", "batch-prep", "campus-lunch", "high-fiber"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "couscous", "amount": 150, "unit": "g" },
+        { "ingredientId": "canned_chickpeas", "amount": 200, "unit": "g", "prepNote": "drained" },
+        { "ingredientId": "feta_cheese", "amount": 100, "unit": "g", "prepNote": "crumbled" },
+        { "ingredientId": "cucumber", "amount": 0.5, "unit": "pcs", "prepNote": "diced" },
+        { "ingredientId": "cherry_tomatoes", "amount": 125, "unit": "g", "prepNote": "halved" },
+        { "ingredientId": "olive_oil", "amount": 20, "unit": "ml" },
+        { "ingredientId": "veg_stock_cubes", "amount": 0.5, "unit": "pcs" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Dissolve half a stock cube in 200ml boiling water. Pour over 150g couscous, cover, and steam.", "timerSeconds": 300, "timerLabel": "Steam couscous" },
+        { "order": 2, "instruction": "Fluff couscous with a fork and drizzle with 20ml olive oil." },
+        { "order": 3, "instruction": "Fold in 200g drained chickpeas, diced cucumber, 125g halved cherry tomatoes, and 100g crumbled feta." }
+      ]
+    },
+    {
+      "id": "bok-choy-egg-noodle-soup",
+      "title": "Student Paksoi & Egg Noodle Soup",
+      "dutchSubtitle": "Snelle noedelsoep met paksoi & ei",
+      "description": "Warm, comforting Maastricht winter lunch that rescues leftover paksoi and carrots in one pot.",
+      "slots": ["lunch", "dinner"],
+      "effort": "low",
+      "activePrepMinutes": 8,
+      "totalMinutes": 12,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": ["stove"],
+      "tags": ["vegetarian", "one-pot", "quick", "budget-hero"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "egg_noodles", "amount": 85, "unit": "g" },
+        { "ingredientId": "paksoi", "amount": 150, "unit": "g", "prepNote": "chopped" },
+        { "ingredientId": "carrots", "amount": 80, "unit": "g", "prepNote": "thinly sliced" },
+        { "ingredientId": "eggs", "amount": 2, "unit": "pcs" },
+        { "ingredientId": "garlic", "amount": 2, "unit": "pcs", "prepNote": "sliced" },
+        { "ingredientId": "soy_sauce", "amount": 20, "unit": "ml" },
+        { "ingredientId": "veg_stock_cubes", "amount": 1, "unit": "pcs" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Bring 550ml water to a boil with 1 stock cube, 20ml soy sauce, 2 sliced garlic cloves, and 80g sliced carrots.", "timerSeconds": 240, "timerLabel": "Simmer broth" },
+        { "order": 2, "instruction": "Add 85g noodles and 150g chopped paksoi stems. Gently crack in 2 eggs to poach right in the broth.", "timerSeconds": 240, "timerLabel": "Cook noodles & eggs" },
+        { "order": 3, "instruction": "Stir in paksoi leaves for the final 30 seconds and serve steaming hot." }
+      ]
+    },
+    {
+      "id": "creamy-spinach-lentil-curry",
+      "title": "Creamy Spinach & Red Lentil Dal",
+      "dutchSubtitle": "Romige spinazie-linzencurry met basmatirijst",
+      "description": "The ultimate student batch-cook hero: ultra-cheap, packed with iron, protein & fiber, and tastes even better on day 2.",
+      "slots": ["dinner", "lunch"],
+      "effort": "high",
+      "activePrepMinutes": 14,
+      "totalMinutes": 30,
+      "baseServings": 4,
+      "batchFriendly": true,
+      "leftoverDays": 3,
+      "equipment": ["stove"],
+      "tags": ["vegan", "batch-prep", "budget-hero", "high-fiber", "iron-rich"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "red_lentils", "amount": 250, "unit": "g", "prepNote": "rinsed" },
+        { "ingredientId": "basmati_rice", "amount": 300, "unit": "g" },
+        { "ingredientId": "frozen_spinach", "amount": 300, "unit": "g" },
+        { "ingredientId": "canned_tomatoes", "amount": 400, "unit": "g" },
+        { "ingredientId": "coconut_milk", "amount": 400, "unit": "ml" },
+        { "ingredientId": "yellow_onion", "amount": 2, "unit": "pcs", "prepNote": "diced" },
+        { "ingredientId": "garlic", "amount": 3, "unit": "pcs", "prepNote": "minced" },
+        { "ingredientId": "curry_spice", "amount": 15, "unit": "g" },
+        { "ingredientId": "olive_oil", "amount": 15, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Sauté 2 diced onions in 15ml olive oil in a large pot until golden, then add 3 minced garlic cloves and 15g curry spice for 1 minute.", "timerSeconds": 300, "timerLabel": "Sauté aromatics" },
+        { "order": 2, "instruction": "Stir in 250g rinsed red lentils, 400g diced tomatoes, 400ml coconut milk, and 300ml water. Simmer uncovered, stirring occasionally.", "timerSeconds": 1080, "timerLabel": "Simmer lentil curry" },
+        { "order": 3, "instruction": "Meanwhile, boil 300g basmati rice in 600ml salted water until tender.", "timerSeconds": 660, "timerLabel": "Cook basmati rice" },
+        { "order": 4, "instruction": "Stir 300g frozen spinach into the hot dal until thawed and vibrant green. Portion into containers for the week.", "timerSeconds": 180, "timerLabel": "Melt spinach in" }
+      ]
+    },
+    {
+      "id": "pasta-pesto-chicken",
+      "title": "Pesto Chicken & Cherry Tomato Pasta",
+      "dutchSubtitle": "Volkoren pasta pesto met kip, tomaat & spinazie",
+      "description": "High-protein Dutch student classic that batch-cooks effortlessly and shares pesto & spinach across lunches.",
+      "slots": ["dinner", "lunch"],
+      "effort": "low",
+      "activePrepMinutes": 12,
+      "totalMinutes": 20,
+      "baseServings": 3,
+      "batchFriendly": true,
+      "leftoverDays": 3,
+      "equipment": ["stove"],
+      "tags": ["high-protein", "batch-prep", "student-favorite"],
+      "occasions": ["exam_week", "roommate_dinner", "hosting_friends"],
+      "ingredients": [
+        { "ingredientId": "pasta_penne", "amount": 270, "unit": "g" },
+        { "ingredientId": "chicken_breast", "amount": 350, "unit": "g", "prepNote": "cubed" },
+        { "ingredientId": "green_pesto", "amount": 100, "unit": "g" },
+        { "ingredientId": "cherry_tomatoes", "amount": 180, "unit": "g", "prepNote": "halved" },
+        { "ingredientId": "fresh_spinach", "amount": 120, "unit": "g" },
+        { "ingredientId": "mozzarella", "amount": 65, "unit": "g", "prepNote": "torn" },
+        { "ingredientId": "garlic", "amount": 2, "unit": "pcs", "prepNote": "minced" },
+        { "ingredientId": "olive_oil", "amount": 15, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Boil 270g whole wheat penne in salted water until al dente. Reserve 60ml pasta water before draining.", "timerSeconds": 600, "timerLabel": "Boil pasta" },
+        { "order": 2, "instruction": "Pan-fry 350g cubed chicken breast in 15ml olive oil with 2 minced garlic cloves until golden and cooked through.", "timerSeconds": 420, "timerLabel": "Brown chicken" },
+        { "order": 3, "instruction": "Add 180g halved cherry tomatoes and 120g fresh spinach to the chicken pan for 2 minutes until spinach wilts.", "timerSeconds": 120, "timerLabel": "Wilt greens & tomatoes" },
+        { "order": 4, "instruction": "Toss hot pasta, 100g green pesto, and a splash of pasta water together. Top with torn mozzarella." }
+      ]
+    },
+    {
+      "id": "chili-sin-carne-beans",
+      "title": "Budget Black Bean Chili & Rice",
+      "dutchSubtitle": "Chili sin carne met zwarte bonen, maïs & rijst",
+      "description": "Four hearty portions under €6 total! Fiber powerhouse that uses canned beans, sweetcorn, and bell peppers.",
+      "slots": ["dinner", "lunch"],
+      "effort": "high",
+      "activePrepMinutes": 14,
+      "totalMinutes": 30,
+      "baseServings": 4,
+      "batchFriendly": true,
+      "leftoverDays": 3,
+      "equipment": ["stove"],
+      "tags": ["vegan", "batch-prep", "budget-hero", "high-fiber"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "canned_black_beans", "amount": 400, "unit": "g", "prepNote": "drained" },
+        { "ingredientId": "canned_kidney_beans", "amount": 400, "unit": "g", "prepNote": "drained" },
+        { "ingredientId": "canned_tomatoes", "amount": 400, "unit": "g" },
+        { "ingredientId": "canned_sweetcorn", "amount": 150, "unit": "g", "prepNote": "drained" },
+        { "ingredientId": "bell_pepper", "amount": 1.5, "unit": "pcs", "prepNote": "diced" },
+        { "ingredientId": "yellow_onion", "amount": 1, "unit": "pcs", "prepNote": "diced" },
+        { "ingredientId": "garlic", "amount": 3, "unit": "pcs", "prepNote": "minced" },
+        { "ingredientId": "basmati_rice", "amount": 300, "unit": "g" },
+        { "ingredientId": "curry_spice", "amount": 12, "unit": "g" },
+        { "ingredientId": "olive_oil", "amount": 15, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Soften 1 diced onion, 1.5 diced bell peppers, and 3 minced garlic cloves in 15ml oil with 12g spice mix.", "timerSeconds": 300, "timerLabel": "Sauté peppers & onion" },
+        { "order": 2, "instruction": "Add black beans, kidney beans, 400g diced tomatoes, 150g sweetcorn, and 150ml water. Simmer until thick.", "timerSeconds": 1080, "timerLabel": "Simmer chili" },
+        { "order": 3, "instruction": "Cook 300g basmati rice on the side and serve alongside the smoky bean chili.", "timerSeconds": 660, "timerLabel": "Boil rice" }
+      ]
+    },
+    {
+      "id": "dutch-spinach-stamppot",
+      "title": "Dutch Spinach Stamppot & Sausage",
+      "dutchSubtitle": "Hollandse spinaziestamppot met rookworst & kaas",
+      "description": "True Maastricht student winter comfort food: creamy mashed potatoes folded with frozen spinach, Gouda, and rookworst.",
+      "slots": ["dinner"],
+      "effort": "high",
+      "activePrepMinutes": 15,
+      "totalMinutes": 28,
+      "baseServings": 3,
+      "batchFriendly": true,
+      "leftoverDays": 2,
+      "equipment": ["stove", "freezer"],
+      "tags": ["dutch-classic", "batch-prep", "comfort-food", "budget-hero"],
+      "occasions": ["roommate_dinner", "exam_week"],
+      "ingredients": [
+        { "ingredientId": "potatoes", "amount": 900, "unit": "g", "prepNote": "peeled and cubed" },
+        { "ingredientId": "frozen_spinach", "amount": 450, "unit": "g" },
+        { "ingredientId": "rookworst", "amount": 275, "unit": "g" },
+        { "ingredientId": "milk", "amount": 120, "unit": "ml" },
+        { "ingredientId": "gouda_cheese", "amount": 80, "unit": "g" },
+        { "ingredientId": "yellow_onion", "amount": 1, "unit": "pcs", "prepNote": "sliced" },
+        { "ingredientId": "olive_oil", "amount": 10, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Boil 900g cubed floury potatoes in salted water until fork-tender. Rest the rookworst on top for the final 10 minutes to warm.", "timerSeconds": 1080, "timerLabel": "Boil potatoes" },
+        { "order": 2, "instruction": "In a small pan, caramelize 1 sliced onion in 10ml oil and thaw 450g frozen spinach.", "timerSeconds": 360, "timerLabel": "Thaw spinach & fry onion" },
+        { "order": 3, "instruction": "Drain potatoes, mash with 120ml warm milk, fold in the spinach, onions, and 80g grated Gouda. Top with sliced rookworst." }
+      ]
+    },
+    {
+      "id": "teriyaki-chicken-broccoli-rice",
+      "title": "Teriyaki Chicken & Broccoli Rice Bowl",
+      "dutchSubtitle": "Kip teriyaki met broccoli, wortel & rijst",
+      "description": "High-protein gym & exam week meal prep bowl with a sticky 3-ingredient homemade soy-honey glaze.",
+      "slots": ["dinner", "lunch"],
+      "effort": "high",
+      "activePrepMinutes": 15,
+      "totalMinutes": 25,
+      "baseServings": 3,
+      "batchFriendly": true,
+      "leftoverDays": 3,
+      "equipment": ["stove"],
+      "tags": ["high-protein", "batch-prep", "gym-friendly"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "chicken_breast", "amount": 450, "unit": "g", "prepNote": "cubed" },
+        { "ingredientId": "broccoli", "amount": 450, "unit": "g", "prepNote": "cut into florets" },
+        { "ingredientId": "carrots", "amount": 180, "unit": "g", "prepNote": "thinly sliced" },
+        { "ingredientId": "basmati_rice", "amount": 250, "unit": "g" },
+        { "ingredientId": "soy_sauce", "amount": 45, "unit": "ml" },
+        { "ingredientId": "honey", "amount": 25, "unit": "ml" },
+        { "ingredientId": "garlic", "amount": 3, "unit": "pcs", "prepNote": "minced" },
+        { "ingredientId": "olive_oil", "amount": 15, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Cook 250g basmati rice in 500ml water.", "timerSeconds": 660, "timerLabel": "Cook rice" },
+        { "order": 2, "instruction": "Steam or boil 450g broccoli florets and 180g carrot slices until crisp-tender.", "timerSeconds": 300, "timerLabel": "Steam broccoli & carrots" },
+        { "order": 3, "instruction": "Sear 450g cubed chicken in 15ml oil over high heat until browned.", "timerSeconds": 420, "timerLabel": "Sear chicken" },
+        { "order": 4, "instruction": "Pour in 45ml soy sauce, 25ml honey, 3 minced garlic cloves, and 30ml water. Bubble until glossy, then toss with veggies and serve over rice.", "timerSeconds": 180, "timerLabel": "Reduce teriyaki glaze" }
+      ]
+    },
+    {
+      "id": "peanut-tofu-noodles",
+      "title": "Crispy Tofu & Paksoi Peanut Noodles",
+      "dutchSubtitle": "Pindasaus noedels met tofu & paksoi",
+      "description": "Fast, craveable vegan stir-fry using Dutch 100% peanut butter, paksoi, carrots, and wok noodles.",
+      "slots": ["dinner", "lunch"],
+      "effort": "low",
+      "activePrepMinutes": 12,
+      "totalMinutes": 16,
+      "baseServings": 2,
+      "batchFriendly": true,
+      "leftoverDays": 2,
+      "equipment": ["stove"],
+      "tags": ["vegan", "quick", "healthy-fats", "budget-hero"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "egg_noodles", "amount": 170, "unit": "g" },
+        { "ingredientId": "firm_tofu", "amount": 250, "unit": "g", "prepNote": "pressed & cubed" },
+        { "ingredientId": "paksoi", "amount": 250, "unit": "g", "prepNote": "chopped" },
+        { "ingredientId": "carrots", "amount": 120, "unit": "g", "prepNote": "julienned" },
+        { "ingredientId": "peanut_butter", "amount": 50, "unit": "g" },
+        { "ingredientId": "soy_sauce", "amount": 35, "unit": "ml" },
+        { "ingredientId": "garlic", "amount": 2, "unit": "pcs", "prepNote": "minced" },
+        { "ingredientId": "olive_oil", "amount": 15, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Whisk 50g peanut butter, 35ml soy sauce, 2 minced garlic cloves, and 60ml warm water into a smooth satay-style sauce." },
+        { "order": 2, "instruction": "Boil 170g noodles according to pack instructions.", "timerSeconds": 240, "timerLabel": "Boil noodles" },
+        { "order": 3, "instruction": "Fry 250g cubed tofu in 15ml oil until golden on the edges.", "timerSeconds": 360, "timerLabel": "Crisp tofu" },
+        { "order": 4, "instruction": "Add 250g chopped paksoi and 120g carrots for 2 minutes, then toss everything with the drained noodles and peanut sauce.", "timerSeconds": 120, "timerLabel": "Wilt paksoi" }
+      ]
+    },
+    {
+      "id": "shakshuka-chickpeas",
+      "title": "One-Pan Chickpea Shakshuka & Bread",
+      "dutchSubtitle": "Shakshuka met kikkererwten, feta & brood",
+      "description": "Cozy skillet dinner with eggs poached in spiced tomato-chickpea sauce — minimal washing up.",
+      "slots": ["dinner", "lunch"],
+      "effort": "low",
+      "activePrepMinutes": 10,
+      "totalMinutes": 20,
+      "baseServings": 2,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": ["stove"],
+      "tags": ["vegetarian", "one-pan", "iron-rich", "high-protein"],
+      "occasions": ["roommate_dinner", "hosting_friends"],
+      "ingredients": [
+        { "ingredientId": "canned_tomatoes", "amount": 400, "unit": "g" },
+        { "ingredientId": "canned_chickpeas", "amount": 200, "unit": "g", "prepNote": "drained" },
+        { "ingredientId": "eggs", "amount": 4, "unit": "pcs" },
+        { "ingredientId": "bell_pepper", "amount": 1, "unit": "pcs", "prepNote": "diced" },
+        { "ingredientId": "yellow_onion", "amount": 1, "unit": "pcs", "prepNote": "diced" },
+        { "ingredientId": "garlic", "amount": 2, "unit": "pcs", "prepNote": "minced" },
+        { "ingredientId": "feta_cheese", "amount": 60, "unit": "g", "prepNote": "crumbled" },
+        { "ingredientId": "whole_wheat_bread", "amount": 4, "unit": "pcs" },
+        { "ingredientId": "curry_spice", "amount": 8, "unit": "g" },
+        { "ingredientId": "olive_oil", "amount": 15, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Sauté 1 diced onion and 1 diced bell pepper in 15ml olive oil until soft. Add 2 minced garlic cloves and 8g spices.", "timerSeconds": 300, "timerLabel": "Sauté pepper base" },
+        { "order": 2, "instruction": "Pour in 400g diced tomatoes and 200g drained chickpeas. Simmer for 6 minutes until thickened.", "timerSeconds": 360, "timerLabel": "Simmer tomato sauce" },
+        { "order": 3, "instruction": "Make 4 wells, crack an egg into each, cover with a lid, and cook until whites are set.", "timerSeconds": 360, "timerLabel": "Poach eggs" },
+        { "order": 4, "instruction": "Crumble 60g feta over the pan and scoop up with 4 slices of crusty whole wheat bread." }
+      ]
+    },
+    {
+      "id": "oven-roasted-salmon-potatoes",
+      "title": "Sheet-Pan Salmon, Potatoes & Broccoli",
+      "dutchSubtitle": "Ovenzalm met aardappels, broccoli & tomaatjes",
+      "description": "Impressive yet effortless oven traybake packed with omega-3 healthy fats — ideal for hosting friends.",
+      "slots": ["dinner"],
+      "effort": "high",
+      "activePrepMinutes": 12,
+      "totalMinutes": 35,
+      "baseServings": 2,
+      "batchFriendly": false,
+      "leftoverDays": 2,
+      "equipment": ["oven"],
+      "tags": ["high-protein", "healthy-fats", "hosting", "sheet-pan"],
+      "occasions": ["hosting_friends", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "salmon_fillet", "amount": 250, "unit": "g" },
+        { "ingredientId": "potatoes", "amount": 500, "unit": "g", "prepNote": "cut in wedges" },
+        { "ingredientId": "broccoli", "amount": 350, "unit": "g", "prepNote": "florets" },
+        { "ingredientId": "cherry_tomatoes", "amount": 125, "unit": "g" },
+        { "ingredientId": "olive_oil", "amount": 25, "unit": "ml" },
+        { "ingredientId": "garlic", "amount": 2, "unit": "pcs", "prepNote": "minced" },
+        { "ingredientId": "italian_herbs", "amount": 5, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Preheat oven to 200°C. Toss 500g potato wedges with 15ml olive oil and Italian herbs on a baking tray and roast.", "timerSeconds": 900, "timerLabel": "Roast potatoes", "tempC": 200 },
+        { "order": 2, "instruction": "Push potatoes to the sides. Add 350g broccoli florets, 125g cherry tomatoes, and 2 salmon fillets rubbed with 10ml oil and garlic." },
+        { "order": 3, "instruction": "Return tray to 200°C oven and bake until salmon flakes easily.", "timerSeconds": 840, "timerLabel": "Bake salmon & veg", "tempC": 200 }
+      ]
+    },
+    {
+      "id": "airfryer-crispy-sweet-potato-bowl",
+      "title": "Air Fryer Sweet Potato & Chickpea Bowl",
+      "dutchSubtitle": "Airfryer zoete aardappel, kikkererwten & feta",
+      "description": "Ultra-crispy spiced sweet potato cubes and crunchy chickpeas straight from the student air fryer.",
+      "slots": ["dinner", "lunch"],
+      "effort": "low",
+      "activePrepMinutes": 8,
+      "totalMinutes": 22,
+      "baseServings": 2,
+      "batchFriendly": true,
+      "leftoverDays": 2,
+      "equipment": ["air_fryer"],
+      "tags": ["vegetarian", "air-fryer", "high-fiber"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "sweet_potato", "amount": 500, "unit": "g", "prepNote": "cut into 2cm cubes" },
+        { "ingredientId": "canned_chickpeas", "amount": 240, "unit": "g", "prepNote": "drained & patted dry" },
+        { "ingredientId": "fresh_spinach", "amount": 100, "unit": "g" },
+        { "ingredientId": "hummus", "amount": 80, "unit": "g" },
+        { "ingredientId": "feta_cheese", "amount": 80, "unit": "g", "prepNote": "crumbled" },
+        { "ingredientId": "curry_spice", "amount": 8, "unit": "g" },
+        { "ingredientId": "olive_oil", "amount": 15, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Toss 500g sweet potato cubes and 240g dry chickpeas with 15ml olive oil, 8g spices, and salt." },
+        { "order": 2, "instruction": "Air-fry at 195°C for 16 minutes, shaking the basket halfway through until golden and crisp.", "timerSeconds": 960, "timerLabel": "Air-fry bowl", "tempC": 195 },
+        { "order": 3, "instruction": "Serve over 100g fresh spinach with generous dollops of 80g hummus and 80g crumbled feta." }
+      ]
+    },
+    {
+      "id": "lentil-bolognese-pasta",
+      "title": "Hearty Lentil & Mushroom Bolognese",
+      "dutchSubtitle": "Linzen-champignon bolognese met volkoren pasta",
+      "description": "Rich, savory batch-cook bolognese that feeds roommates or stocks your fridge for 4 busy study days.",
+      "slots": ["dinner", "lunch"],
+      "effort": "high",
+      "activePrepMinutes": 15,
+      "totalMinutes": 32,
+      "baseServings": 4,
+      "batchFriendly": true,
+      "leftoverDays": 3,
+      "equipment": ["stove"],
+      "tags": ["vegetarian", "batch-prep", "budget-hero", "iron-rich", "high-fiber"],
+      "occasions": ["roommate_dinner", "exam_week", "hosting_friends"],
+      "ingredients": [
+        { "ingredientId": "pasta_penne", "amount": 360, "unit": "g" },
+        { "ingredientId": "red_lentils", "amount": 200, "unit": "g", "prepNote": "rinsed" },
+        { "ingredientId": "mushrooms", "amount": 250, "unit": "g", "prepNote": "finely chopped" },
+        { "ingredientId": "carrots", "amount": 180, "unit": "g", "prepNote": "finely diced" },
+        { "ingredientId": "canned_tomatoes", "amount": 800, "unit": "g" },
+        { "ingredientId": "yellow_onion", "amount": 1, "unit": "pcs", "prepNote": "diced" },
+        { "ingredientId": "garlic", "amount": 3, "unit": "pcs", "prepNote": "minced" },
+        { "ingredientId": "gouda_cheese", "amount": 80, "unit": "g" },
+        { "ingredientId": "italian_herbs", "amount": 8, "unit": "g" },
+        { "ingredientId": "olive_oil", "amount": 15, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Sauté 1 diced onion, 180g diced carrots, and 250g chopped mushrooms in 15ml olive oil until browned.", "timerSeconds": 420, "timerLabel": "Brown veg & mushrooms" },
+        { "order": 2, "instruction": "Add 3 minced garlic cloves, 8g Italian herbs, 200g rinsed red lentils, 800g diced tomatoes, and 250ml water. Simmer until thick.", "timerSeconds": 1080, "timerLabel": "Simmer bolognese" },
+        { "order": 3, "instruction": "Boil 360g whole wheat pasta al dente, drain, and top with the lentil sauce and 80g grated Gouda.", "timerSeconds": 600, "timerLabel": "Boil pasta" }
+      ]
+    },
+    {
+      "id": "rice-cooker-chicken-veggie-pilaf",
+      "title": "One-Pot Rice Cooker Chicken & Pea Pilaf",
+      "dutchSubtitle": "Rijstkoker kip & groente pilaf",
+      "description": "Dump everything in your rice cooker, hit cook, and keep studying — 3 high-protein portions with 1 pot to rinse.",
+      "slots": ["dinner", "lunch"],
+      "effort": "low",
+      "activePrepMinutes": 8,
+      "totalMinutes": 25,
+      "baseServings": 3,
+      "batchFriendly": true,
+      "leftoverDays": 3,
+      "equipment": ["rice_cooker", "freezer"],
+      "tags": ["high-protein", "batch-prep", "one-pot", "exam-fuel"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "basmati_rice", "amount": 250, "unit": "g", "prepNote": "rinsed" },
+        { "ingredientId": "chicken_breast", "amount": 350, "unit": "g", "prepNote": "thinly sliced" },
+        { "ingredientId": "frozen_peas", "amount": 180, "unit": "g" },
+        { "ingredientId": "carrots", "amount": 150, "unit": "g", "prepNote": "finely diced" },
+        { "ingredientId": "yellow_onion", "amount": 1, "unit": "pcs", "prepNote": "diced" },
+        { "ingredientId": "garlic", "amount": 2, "unit": "pcs", "prepNote": "minced" },
+        { "ingredientId": "soy_sauce", "amount": 35, "unit": "ml" },
+        { "ingredientId": "veg_stock_cubes", "amount": 1, "unit": "pcs" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Add 250g rinsed rice, 480ml warm water, 1 crumbled stock cube, and 35ml soy sauce to the rice cooker bowl." },
+        { "order": 2, "instruction": "Layer 350g thinly sliced chicken, 1 diced onion, 150g diced carrots, 180g frozen peas, and 2 garlic cloves on top." },
+        { "order": 3, "instruction": "Close lid and press Cook. Let rest 5 minutes on Keep Warm before fluffing.", "timerSeconds": 1200, "timerLabel": "Rice cooker cycle" }
+      ]
+    },
+    {
+      "id": "oven-baked-feta-tomato-pasta",
+      "title": "Baked Feta & Cherry Tomato Pasta",
+      "dutchSubtitle": "Ovenpasta met gesmolten feta, tomaat & spinazie",
+      "description": "Crowd-pleasing hosting & roommate dinner: roast a whole block of feta with cherry tomatoes into an instant creamy sauce.",
+      "slots": ["dinner"],
+      "effort": "high",
+      "activePrepMinutes": 10,
+      "totalMinutes": 30,
+      "baseServings": 3,
+      "batchFriendly": true,
+      "leftoverDays": 2,
+      "equipment": ["oven", "stove"],
+      "tags": ["vegetarian", "hosting", "student-favorite"],
+      "occasions": ["hosting_friends", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "pasta_penne", "amount": 280, "unit": "g" },
+        { "ingredientId": "feta_cheese", "amount": 200, "unit": "g" },
+        { "ingredientId": "cherry_tomatoes", "amount": 250, "unit": "g" },
+        { "ingredientId": "fresh_spinach", "amount": 120, "unit": "g" },
+        { "ingredientId": "garlic", "amount": 3, "unit": "pcs", "prepNote": "smashed" },
+        { "ingredientId": "olive_oil", "amount": 30, "unit": "ml" },
+        { "ingredientId": "italian_herbs", "amount": 6, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Preheat oven to 200°C. Place 200g feta block in an oven dish surrounded by 250g cherry tomatoes, 3 garlic cloves, 30ml olive oil, and 6g Italian herbs." },
+        { "order": 2, "instruction": "Bake at 200°C until tomatoes burst and feta is golden and soft.", "timerSeconds": 1320, "timerLabel": "Bake feta & tomatoes", "tempC": 200 },
+        { "order": 3, "instruction": "Boil 280g pasta until al dente, saving 80ml pasta water.", "timerSeconds": 600, "timerLabel": "Boil pasta" },
+        { "order": 4, "instruction": "Mash baked feta and tomatoes into a creamy sauce, stir in 120g fresh spinach and hot pasta until glossy." }
+      ]
+    },
+    {
+      "id": "microwave-baked-sweet-potato",
+      "title": "10-Minute Microwave Stuffed Sweet Potato",
+      "dutchSubtitle": "Gepofte zoete aardappel met zwarte bonen & kwark",
+      "description": "Zero-stove dorm room hero: fluffy baked sweet potato topped with black beans, sweetcorn, and Gouda.",
+      "slots": ["dinner", "lunch"],
+      "effort": "low",
+      "activePrepMinutes": 5,
+      "totalMinutes": 11,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": ["microwave"],
+      "tags": ["vegetarian", "dorm-friendly", "quick", "high-fiber"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "sweet_potato", "amount": 250, "unit": "g", "prepNote": "pricked with a fork" },
+        { "ingredientId": "canned_black_beans", "amount": 130, "unit": "g", "prepNote": "drained" },
+        { "ingredientId": "canned_sweetcorn", "amount": 75, "unit": "g" },
+        { "ingredientId": "gouda_cheese", "amount": 30, "unit": "g" },
+        { "ingredientId": "kwark", "amount": 50, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Prick 250g sweet potato all over with a fork and microwave on high until soft, flipping halfway.", "timerSeconds": 480, "timerLabel": "Microwave sweet potato" },
+        { "order": 2, "instruction": "Slice open lengthwise, fluff the inside with a fork, and stuff with 130g black beans, 75g sweetcorn, and 30g Gouda." },
+        { "order": 3, "instruction": "Microwave 1 more minute to melt cheese, then top with 50g cool kwark.", "timerSeconds": 60, "timerLabel": "Melt cheese" }
+      ]
+    },
+    {
+      "id": "apple-pb-slices",
+      "title": "Crisp Elstar Apple & Peanut Butter",
+      "dutchSubtitle": "Elstar appel met 100% pindakaas",
+      "description": "2-minute library break snack balancing crisp sweetness with filling protein and healthy fats.",
+      "slots": ["snack"],
+      "effort": "low",
+      "activePrepMinutes": 2,
+      "totalMinutes": 2,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": [],
+      "tags": ["vegan", "no-cook", "budget-hero", "healthy-fats"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "apples", "amount": 1, "unit": "pcs", "prepNote": "sliced into wedges" },
+        { "ingredientId": "peanut_butter", "amount": 25, "unit": "g" },
+        { "ingredientId": "cinnamon", "amount": 1, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Core and slice 1 Elstar apple into 8 crisp wedges." },
+        { "order": 2, "instruction": "Dust lightly with cinnamon and dip into 25g 100% peanut butter." }
+      ]
+    },
+    {
+      "id": "veggie-sticks-hummus",
+      "title": "Carrot & Cucumber Hummus Dippers",
+      "dutchSubtitle": "Wortel & komkommer met hummus",
+      "description": "Crunchy veggie boost that helps hit daily vegetable targets and finishes off your hummus tub.",
+      "slots": ["snack"],
+      "effort": "low",
+      "activePrepMinutes": 3,
+      "totalMinutes": 3,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 2,
+      "equipment": [],
+      "tags": ["vegan", "no-cook", "veggie-boost", "budget-hero"],
+      "occasions": ["exam_week", "roommate_dinner"],
+      "ingredients": [
+        { "ingredientId": "carrots", "amount": 120, "unit": "g", "prepNote": "cut in sticks" },
+        { "ingredientId": "cucumber", "amount": 0.25, "unit": "pcs", "prepNote": "cut in sticks" },
+        { "ingredientId": "hummus", "amount": 60, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Wash and slice 120g carrots and a quarter cucumber into dipping batons." },
+        { "order": 2, "instruction": "Serve with 60g hummus for dipping." }
+      ]
+    },
+    {
+      "id": "kwark-walnut-honey",
+      "title": "Protein Kwark, Walnuts & Honey",
+      "dutchSubtitle": "Magere kwark met walnoten & honing",
+      "description": "Brain-fuel evening snack with 18g protein and omega-3 rich walnuts.",
+      "slots": ["snack"],
+      "effort": "low",
+      "activePrepMinutes": 2,
+      "totalMinutes": 2,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": [],
+      "tags": ["vegetarian", "high-protein", "no-cook", "healthy-fats"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "kwark", "amount": 200, "unit": "g" },
+        { "ingredientId": "walnuts", "amount": 20, "unit": "g", "prepNote": "crushed" },
+        { "ingredientId": "honey", "amount": 10, "unit": "ml" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Spoon 200g Dutch kwark into a bowl." },
+        { "order": 2, "instruction": "Top with 20g crushed walnuts and drizzle 10ml honey." }
+      ]
+    },
+    {
+      "id": "pb-banana-rice-cakes",
+      "title": "Peanut Butter Banana Rice Cakes",
+      "dutchSubtitle": "Rijstwafels met pindakaas & banaan",
+      "description": "Fast, cheap pre-lecture or pre-workout crunch that uses up ripe bananas.",
+      "slots": ["snack"],
+      "effort": "low",
+      "activePrepMinutes": 2,
+      "totalMinutes": 2,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": [],
+      "tags": ["vegan", "no-cook", "budget-hero"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "rice_cakes", "amount": 3, "unit": "pcs" },
+        { "ingredientId": "peanut_butter", "amount": 25, "unit": "g" },
+        { "ingredientId": "bananas", "amount": 0.5, "unit": "pcs", "prepNote": "sliced" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Spread 25g peanut butter evenly across 3 whole grain rice cakes." },
+        { "order": 2, "instruction": "Top with half a sliced banana and a pinch of cinnamon if desired." }
+      ]
+    },
+    {
+      "id": "microwave-banana-oat-mug-cake",
+      "title": "2-Minute Banana Oat Mug Cake",
+      "dutchSubtitle": "Banaan-havermout mokcake uit de magnetron",
+      "description": "Warm, healthy late-night study treat made right inside a coffee mug in 2 minutes.",
+      "slots": ["snack", "breakfast"],
+      "effort": "low",
+      "activePrepMinutes": 3,
+      "totalMinutes": 5,
+      "baseServings": 1,
+      "batchFriendly": false,
+      "leftoverDays": 1,
+      "equipment": ["microwave"],
+      "tags": ["vegetarian", "dorm-friendly", "quick"],
+      "occasions": ["exam_week"],
+      "ingredients": [
+        { "ingredientId": "bananas", "amount": 0.5, "unit": "pcs", "prepNote": "mashed" },
+        { "ingredientId": "eggs", "amount": 1, "unit": "pcs" },
+        { "ingredientId": "rolled_oats", "amount": 40, "unit": "g" },
+        { "ingredientId": "milk", "amount": 40, "unit": "ml" },
+        { "ingredientId": "cinnamon", "amount": 2, "unit": "g" }
+      ],
+      "steps": [
+        { "order": 1, "instruction": "Mash half a ripe banana in a large microwave-safe mug. Beat in 1 egg, 40g oats, 40ml milk, and 2g cinnamon." },
+        { "order": 2, "instruction": "Microwave on high until risen and springy to the touch.", "timerSeconds": 110, "timerLabel": "Microwave mug cake" },
+        { "order": 3, "instruction": "Let cool 1 minute before eating straight from the mug." }
+      ]
+    }
+  ]
+}
