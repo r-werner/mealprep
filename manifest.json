@@ -1,0 +1,37 @@
+{
+  "name": "MaasPrep — Maastricht Student Meal Prep",
+  "short_name": "MaasPrep",
+  "description": "Budget-capped weekly meal-prep plans and offline shopping lists for Maastricht supermarkets (Albert Heijn, Lidl, Jumbo, Aldi).",
+  "start_url": "/mealprep/",
+  "scope": "/mealprep/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F6F2",
+  "theme_color": "#1B5E3F",
+  "lang": "en",
+  "categories": [
+    "food",
+    "lifestyle",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/mealprep/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mealprep/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mealprep/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
